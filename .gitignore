@@ -70,6 +70,11 @@ Build
 .agents/
 .claude/
 
+# Local BMAD tooling and development artifacts
+_bmad/
+_bmad-output/
+devdocs/
+
 # IDE configuration
 .vscode/
 .idea/
