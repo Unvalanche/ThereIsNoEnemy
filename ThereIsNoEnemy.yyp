@@ -27,6 +27,15 @@
   },
   "name":"ThereIsNoEnemy",
   "resources":[
+    {"id":{"name":"obj_flag","path":"objects/obj_flag/obj_flag.yy",},},
+    {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_solid","path":"objects/obj_solid/obj_solid.yy",},},
+    {"id":{"name":"obj_spike","path":"objects/obj_spike/obj_spike.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_flag","path":"sprites/spr_flag/spr_flag.yy",},},
+    {"id":{"name":"spr_player","path":"sprites/spr_player/spr_player.yy",},},
+    {"id":{"name":"spr_solid","path":"sprites/spr_solid/spr_solid.yy",},},
+    {"id":{"name":"spr_spike","path":"sprites/spr_spike/spr_spike.yy",},},
     {"id":{"name":"fnt_speech_default","path":"fonts/fnt_speech_default/fnt_speech_default.yy",},},
     {"id":{"name":"obj_speech_bubble","path":"objects/obj_speech_bubble/obj_speech_bubble.yy",},},
     {"id":{"name":"obj_speech_controller","path":"objects/obj_speech_controller/obj_speech_controller.yy",},},
@@ -42,6 +51,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"DialogueDemo","path":"rooms/DialogueDemo/DialogueDemo.yy",},},
   ],
   "templateType":"game",
