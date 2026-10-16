@@ -1,7 +1,10 @@
 // speech_text and actor are supplied by instance_create_depth's variable struct.
 state = "revealing";
+revealing_at_step_start = true;
 body = undefined;
 padding = 12;
+if (!variable_instance_exists(id, "hold_seconds")) hold_seconds = 3;
+remaining_seconds = hold_seconds;
 
 cancel = function() {
     if (state == "revealing" || state == "waiting") state = "cancelled";
@@ -9,8 +12,9 @@ cancel = function() {
 
 confirm = function() {
     if (!instance_exists(actor)) { cancel(); return; }
-    if (state == "revealing") {
-        typist.skip(); // Scribble applies this request on its next tick.
+    if (state == "revealing" || revealing_at_step_start) {
+        // A press on the natural completion frame still belongs to revealing.
+        if (state == "revealing") typist.skip();
         return;
     }
     if (state == "waiting") state = "completed";
