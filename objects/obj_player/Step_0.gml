@@ -1,28 +1,28 @@
 
-vert_speed += 0.1
-hori_speed = 0
+vert_speed += 0.1;
+hori_speed = 0;
 if keyboard_check(ord("A")) && keyboard_check(vk_shift)
 {
-	hori_speed = -2
-}else if keyboard_check(ord("A"))
+	hori_speed = -running_speed;
+} else if keyboard_check(ord("A"))
 {
-	hori_speed = -1
+	hori_speed = -walk_speed;
 }
 
 if keyboard_check(ord("D")) && keyboard_check(vk_shift)
 {
-	hori_speed = 2
+	hori_speed = running_speed;
 }else if keyboard_check(ord("D"))
 {
-	hori_speed = 1
+	hori_speed = walk_speed;
 }
 
 if place_meeting(x, y+1, obj_solid)
 {
-	vert_speed = 0
-	if keyboard_check(vk_space)
+	vert_speed = 0;
+	if keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W"))
 	{
-		vert_speed = -2
+		vert_speed = -jump_power;
 	}
 }
 
