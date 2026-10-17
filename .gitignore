@@ -70,9 +70,7 @@ Build
 .agents/
 .claude/
 
-# Local BMAD tooling and development artifacts
-_bmad/
-_bmad-output/
+# Local development artifacts
 devdocs/
 
 # IDE configuration
