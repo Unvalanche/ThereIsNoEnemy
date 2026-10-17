@@ -1,0 +1,27 @@
+title: Opening
+---
+Where is everyone?
+<<stop>>
+===
+
+title: Bombs
+---
+Bombs start falling
+<<stop>>
+===
+
+title: Dialogue
+---
+I can hear the [shake]rumble[/shake].
+Keep going.
+<<stop>>
+===
+
+title: Ending
+---
+<<DropBombBehindPlayer()>>
+<<ExplodeBomb()>>
+<<KnockbackPlayer(3.6, -2.4)>>
+<<Delay(0.45)>>
+<<TransitionToRoom("rm_hospital_demo", 0.8, 0.8, 1.0)>>
+===
