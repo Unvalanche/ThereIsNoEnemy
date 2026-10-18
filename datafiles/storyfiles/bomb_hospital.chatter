@@ -19,6 +19,7 @@ Keep going.
 
 title: Ending
 ---
+<<SetPlayerControlEnabled(false)>>
 <<DropBombBehindPlayer()>>
 <<ExplodeBomb()>>
 <<KnockbackPlayer(3.6, -2.4)>>

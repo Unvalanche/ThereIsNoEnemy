@@ -4,11 +4,23 @@
 /// @description Call from the story controller Create event before running any nodes to register this Script's public commands.
 /// Usage: chatterbox_commands_register(); Add a ChatterboxAddFunction entry here for each new command.
 function chatterbox_commands_register() {
+    ChatterboxAddFunction("SetPlayerControlEnabled", SetPlayerControlEnabled);
     ChatterboxAddFunction("DropBombBehindPlayer", DropBombBehindPlayer);
     ChatterboxAddFunction("ExplodeBomb", ExplodeBomb);
     ChatterboxAddFunction("KnockbackPlayer", KnockbackPlayer);
     ChatterboxAddFunction("Delay", Delay);
     ChatterboxAddFunction("TransitionToRoom", TransitionToRoom);
+}
+
+/// @description Enable player input, or release the corpse and disable input while gravity and knockback continue.
+/// Usage: <<SetPlayerControlEnabled(false)>>. Mouse dialogue confirmation is unaffected.
+function SetPlayerControlEnabled(_enabled) {
+    if (!instance_exists(player)) {
+        show_error("SetPlayerControlEnabled: required player is missing", true);
+        return;
+    }
+    player.set_control_enabled(_enabled);
+    locked_player = _enabled ? noone : player;
 }
 
 // Each effect owns a named wait; dialogue can only continue the unnamed wait.
@@ -33,7 +45,7 @@ function bomb_command_complete(_wait) {
     ChatterboxContinue(_wait.original_vm, _wait.name);
 }
 
-/// @description Call when a node should drop a bomb behind the player. Waits for landing while the player remains controllable.
+/// @description Drop a bomb behind the player and wait for landing without changing the current input lock.
 /// Usage: <<DropBombBehindPlayer()>>. Falls from above the room at a fixed left offset until ground contact.
 /// Requires a valid player and no existing story bomb. Call ExplodeBomb after landing.
 function DropBombBehindPlayer() {
@@ -82,7 +94,7 @@ function Delay(_seconds) {
 /// @description Use as the source node's final command to fade out, hold black, switch Room, and fade in.
 /// Usage: <<TransitionToRoom("rm_hospital_demo", 0.8, 0.8, 1.0)>>.
 /// Arguments: target Room name, fade-out seconds, black-hold seconds, fade-in seconds. All durations must be >= 0; 0 is valid.
-/// Stops the source VM without executing subsequent node content. Player input remains available throughout the transition.
+/// Stops the source VM without executing subsequent node content; preserves the current player input lock.
 function TransitionToRoom(_room_name, _fade_out, _black_hold, _fade_in) {
     if (!instance_exists(room_fade_start(_room_name, _fade_out, _black_hold, _fade_in))) return;
     // Terminal command: no callback may resume the source VM after Room teardown.
