@@ -1,22 +1,30 @@
 
+if (keyboard_check_pressed(vk_f2))
+{
+	show_debug_log(!is_debug_overlay_open());
+}
+
+// Console typing must not also move or jump the player.
+var _input_enabled = !is_keyboard_used_debug_overlay();
+
 vert_speed += 0.3;
 hori_speed = 0;
 
 var _input_vector = 0;
-if (keyboard_check(ord("A")) && keyboard_check(vk_shift))
+if (_input_enabled && keyboard_check(ord("A")) && keyboard_check(vk_shift))
 {
 	_input_vector = -running_speed;
 } 
-else if (keyboard_check(ord("A")))
+else if (_input_enabled && keyboard_check(ord("A")))
 {
 	_input_vector = -walk_speed;
 }
 
-if (keyboard_check(ord("D")) && keyboard_check(vk_shift))
+if (_input_enabled && keyboard_check(ord("D")) && keyboard_check(vk_shift))
 {
 	_input_vector = running_speed;
 }
-else if (keyboard_check(ord("D")))
+else if (_input_enabled && keyboard_check(ord("D")))
 {
 	_input_vector = walk_speed;
 }
@@ -39,14 +47,14 @@ switch (state)
 		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
 		{
 			vert_speed = 0;
-			if (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W")))
+			if (_input_enabled && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W"))))
 			{
 				vert_speed = -jump_power;
 			}
 		}
 
 
-		if (keyboard_check_pressed(ord("F")))
+		if (_input_enabled && keyboard_check_pressed(ord("F")))
 		{
 			var _probe_dist = 10;
 			var _probe_x1 = x;
