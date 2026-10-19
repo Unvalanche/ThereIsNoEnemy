@@ -19,9 +19,9 @@ Keep going.
 
 title: Ending
 ---
-<<SetPlayerControlEnabled(false)>>
 <<DropBombBehindPlayer()>>
 <<ExplodeBomb()>>
+<<SetPlayerControlEnabled(false)>>
 <<KnockbackPlayer(12, -6)>>
 <<Delay(0.45)>>
 <<TransitionToRoom("rm_hospital_demo", 0.8, 0.8, 1.0)>>
