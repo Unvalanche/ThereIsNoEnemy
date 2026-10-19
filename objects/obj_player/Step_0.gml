@@ -1,5 +1,5 @@
-// ================= 1. 基础重力与输入获取 =================
-vert_speed += 0.2;
+
+vert_speed += 0.3;
 hori_speed = 0;
 
 var _input_vector = 0;
@@ -24,7 +24,7 @@ else if (keyboard_check(ord("D")))
 var _move_dir = sign(_input_vector);
 
 
-// ================= 2. 状态机逻辑 =================
+
 switch (state)
 {
 	case "idle":
@@ -35,7 +35,7 @@ switch (state)
 			image_xscale = facing;
 		}
 
-		// 地面与跳跃
+	
 		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
 		{
 			vert_speed = 0;
@@ -45,10 +45,10 @@ switch (state)
 			}
 		}
 
-		// 按下 F 键检测尸体或箱子
+
 		if (keyboard_check_pressed(ord("F")))
 		{
-			var _probe_dist = 20;
+			var _probe_dist = 10;
 			var _probe_x1 = x;
 			var _probe_x2 = x + (facing * _probe_dist);
 			
@@ -111,12 +111,11 @@ switch (state)
 }
 
 
-// ================= 3. 受击击退叠加与衰减 =================
+
 hori_speed += knockback_hori_speed;
 knockback_hori_speed = sign(knockback_hori_speed) * max(0, abs(knockback_hori_speed) - 0.1);
 
 
-// ================= 4. 支持 obj_solid 子类的双向同步推拉 =================
 var _held_obj = noone;
 if (state == "dragging" && instance_exists(dragging_target)) _held_obj = dragging_target;
 if (state == "pushing"  && instance_exists(pushing_target))  _held_obj = pushing_target;
@@ -131,13 +130,13 @@ if (_held_obj != noone)
 		var _step = min(1, _total_dist) * _move_sign;
 		_total_dist -= 1;
 
-		// 1. 测玩家前方有没有真墙（把箱子/尸体临时挪走，防止推动时玩家撞到箱子本身）
+
 		var _saved_obj_y = _held_obj.y;
 		_held_obj.y -= 100000;
 		var _player_blocked = place_meeting(x + _step, y, obj_solid);
 		_held_obj.y = _saved_obj_y;
 
-		// 2. 测箱子/尸体前方有没有真墙（把玩家也临时挪走，且在 y - 1 处微抬检测，彻底防止小数地面摩擦卡死！）
+
 		var _saved_player_y = y;
 		y -= 100000;
 		var _obj_blocked = false;
@@ -147,7 +146,7 @@ if (_held_obj != noone)
 		}
 		y = _saved_player_y;
 
-		// 只要双方前面都没撞墙，一起平滑移动
+
 		if (!_player_blocked && !_obj_blocked)
 		{
 			x += _step;
@@ -162,7 +161,7 @@ if (_held_obj != noone)
 }
 else
 {
-	// 平时没有抓东西时的普通水平移动
+
 	if (place_meeting(x + hori_speed, y, obj_solid))
 	{
 		while (!place_meeting(x + sign(hori_speed), y, obj_solid))
@@ -175,7 +174,7 @@ else
 }
 
 
-// ================= 5. 垂直移动与碰撞 =================
+
 if (_held_obj != noone) _held_obj.y -= 100000;
 
 if (place_meeting(x, y + vert_speed, obj_solid))
@@ -191,7 +190,7 @@ y += vert_speed;
 if (_held_obj != noone) _held_obj.y += 100000;
 
 
-// ================= 6. 过关与尖刺重开检测 =================
+
 if (place_meeting(x, y, obj_flag))
 {
 	room_goto_next();
