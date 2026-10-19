@@ -108,6 +108,15 @@ switch (state)
 		hori_speed = _move_dir * (walk_speed * 0.5);
 		image_xscale = facing;
 		break;
+
+
+	case "control_locked":
+		// No movement, jump or grab; gravity and knockback below still apply.
+		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
+		{
+			vert_speed = 0;
+		}
+		break;
 }
 
 
@@ -208,4 +217,4 @@ if (_checkpoint != noone && !_checkpoint.activated) {
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
-if (control_enabled && place_meeting(x, y, obj_spike)) respawn();
+if (state != "control_locked" && place_meeting(x, y, obj_spike)) respawn();

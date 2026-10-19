@@ -12,7 +12,7 @@ function chatterbox_commands_register() {
     ChatterboxAddFunction("TransitionToRoom", TransitionToRoom);
 }
 
-/// @description Enable player input, or release the corpse and disable input while gravity and knockback continue.
+/// @description Enable player input, or release the current grab and disable input while gravity and knockback continue.
 /// Usage: <<SetPlayerControlEnabled(false)>>. Mouse dialogue confirmation is unaffected.
 function SetPlayerControlEnabled(_enabled) {
     if (!instance_exists(player)) {

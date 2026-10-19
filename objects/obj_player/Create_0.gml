@@ -22,15 +22,18 @@ knockback = function(_horizontal_speed, _vertical_speed) {
     vert_speed = _vertical_speed;
 };
 
-control_enabled = true;
-grabbed_corpse = noone;
-
-release_corpse = function() {
-grabbed_corpse = noone;
-};
+// Story control lock: entering releases the current grab; unlocking always returns to idle.
 set_control_enabled = function(_enabled) {
-if (!_enabled) release_corpse();
-control_enabled = _enabled;
+    if (!_enabled)
+    {
+        state = "control_locked";
+        dragging_target = noone;
+        pushing_target = noone;
+    }
+    else if (state == "control_locked")
+    {
+        state = "idle";
+    }
 };
 
 // The room start position is the first checkpoint; leaving the room discards it.
@@ -38,7 +41,6 @@ checkpoint_x = x;
 checkpoint_y = y;
 // Respawn only moves the player; the room and story state are kept.
 respawn = function() {
-    release_corpse();
     x = checkpoint_x;
     y = checkpoint_y;
     vert_speed = 0;
