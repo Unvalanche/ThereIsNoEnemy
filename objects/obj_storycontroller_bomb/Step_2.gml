@@ -1,11 +1,12 @@
 if (!instance_exists(player)) exit;
 var _reached = "";
 if (!cinematic_started) {
-    for (var _i = 0; _i < array_length(nodes); _i++) {
-        if (!fired[_i] && player.x >= thresholds[_i]) {
-            fired[_i] = true;
-            _reached = nodes[_i];
-        }
+    // The controller has no mask, so the trigger is queried with the player's mask.
+    var _trigger = noone;
+    with (player) _trigger = instance_place(x, y, obj_story_trigger);
+    if (_trigger != noone && !_trigger.activated) {
+        _trigger.activated = true;
+        _reached = _trigger.node;
     }
 }
 if (_reached != "") {
