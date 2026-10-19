@@ -67,6 +67,7 @@
     {"id":{"name":"scribble_fallback_font","path":"fonts/scribble_fallback_font/scribble_fallback_font.yy",},},
     {"id":{"name":"obj_box_interactable","path":"objects/obj_box_interactable/obj_box_interactable.yy",},},
     {"id":{"name":"obj_camera01","path":"objects/obj_camera01/obj_camera01.yy",},},
+    {"id":{"name":"obj_checkpoint","path":"objects/obj_checkpoint/obj_checkpoint.yy",},},
     {"id":{"name":"obj_corpse","path":"objects/obj_corpse/obj_corpse.yy",},},
     {"id":{"name":"obj_deadman_interactable","path":"objects/obj_deadman_interactable/obj_deadman_interactable.yy",},},
     {"id":{"name":"obj_flag","path":"objects/obj_flag/obj_flag.yy",},},

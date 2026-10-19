@@ -199,4 +199,12 @@ if (place_meeting(x, y, obj_flag))
 if (place_meeting(x, y, obj_spike))
 {
 	room_restart();
+var _checkpoint = instance_place(x, y, obj_checkpoint);
+if (_checkpoint != noone && !_checkpoint.activated) {
+    _checkpoint.activated = true;
+    checkpoint_x = _checkpoint.x;
+    checkpoint_y = _checkpoint.y;
 }
+
+// Control lock makes the player immune; touching a hazard after unlock still kills.
+if (control_enabled && place_meeting(x, y, obj_spike)) respawn();
