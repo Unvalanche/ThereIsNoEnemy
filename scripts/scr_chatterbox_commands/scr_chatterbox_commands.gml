@@ -46,7 +46,7 @@ function bomb_command_complete(_wait) {
 }
 
 /// @description Drop a bomb behind the player and wait for landing without changing the current input lock.
-/// Usage: <<DropBombBehindPlayer()>>. Falls from above the room at a fixed left offset until ground contact.
+/// Usage: <<DropBombBehindPlayer()>>. Falls from just above the camera view at a fixed left offset until ground contact.
 /// Requires a valid player and no existing story bomb. Call ExplodeBomb after landing.
 function DropBombBehindPlayer() {
     var _bomb = story_bomb_create(player);

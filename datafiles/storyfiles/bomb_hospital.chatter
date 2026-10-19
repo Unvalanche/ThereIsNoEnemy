@@ -6,7 +6,7 @@ Where is everyone?
 
 title: Bombs
 ---
-Bombs start falling
+[shake]Take Cover!![/shake]
 <<stop>>
 ===
 
@@ -22,7 +22,7 @@ title: Ending
 <<SetPlayerControlEnabled(false)>>
 <<DropBombBehindPlayer()>>
 <<ExplodeBomb()>>
-<<KnockbackPlayer(3.6, -2.4)>>
+<<KnockbackPlayer(12, -6)>>
 <<Delay(0.45)>>
 <<TransitionToRoom("rm_hospital_demo", 0.8, 0.8, 1.0)>>
 ===

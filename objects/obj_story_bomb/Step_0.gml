@@ -1,5 +1,5 @@
 if (state == "dropping") {
-    var _hits = move_and_collide(0, 12, obj_solid, 12, 0, -1);
+    var _hits = move_and_collide(0, 36, obj_solid, 36, 0, -1);
     if (array_length(_hits) > 0) {
         state = "landed";
         if (!is_undefined(on_landed)) on_landed();
