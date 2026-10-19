@@ -23,7 +23,15 @@ knockback = function(_horizontal_speed, _vertical_speed) {
 };
 
 control_enabled = true;
+grabbed_corpse = noone;
 
+release_corpse = function() {
+grabbed_corpse = noone;
+};
+set_control_enabled = function(_enabled) {
+if (!_enabled) release_corpse();
+control_enabled = _enabled;
+};
 
 // The room start position is the first checkpoint; leaving the room discards it.
 checkpoint_x = x;
