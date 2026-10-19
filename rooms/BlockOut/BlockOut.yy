@@ -431,6 +431,7 @@
     {"name":"inst_335FE0EC","path":"rooms/BlockOut/BlockOut.yy",},
     {"name":"inst_3D65FDC7","path":"rooms/BlockOut/BlockOut.yy",},
     {"name":"inst_355AB461","path":"rooms/BlockOut/BlockOut.yy",},
+    {"name":"inst_11814092","path":"rooms/BlockOut/BlockOut.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -860,6 +861,7 @@
         {"$GMRInstance":"v4","%Name":"inst_335FE0EC","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_335FE0EC","objectId":{"name":"obj_camera01","path":"objects/obj_camera01/obj_camera01.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":672.0,"y":512.0,},
         {"$GMRInstance":"v4","%Name":"inst_3D65FDC7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D65FDC7","objectId":{"name":"obj_deadman_interactable","path":"objects/obj_deadman_interactable/obj_deadman_interactable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":176.0,"y":688.0,},
         {"$GMRInstance":"v4","%Name":"inst_355AB461","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_355AB461","objectId":{"name":"obj_box_interactable","path":"objects/obj_box_interactable/obj_box_interactable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":232.0,"y":664.0,},
+        {"$GMRInstance":"v4","%Name":"inst_11814092","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_11814092","objectId":{"name":"obj_spike","path":"objects/obj_spike/obj_spike.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":672.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Player_Tile","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Player_Tile","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":94,"TileCompressedData":[
           -95,-2147483648,1,0,-93,-2147483648,-2,0,-91,-2147483648,-3,0,2,-2147483648,0,-90,-2147483648,-2,0,-4,
