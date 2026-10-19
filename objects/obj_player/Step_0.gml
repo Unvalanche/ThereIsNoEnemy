@@ -1,58 +1,204 @@
-vert_speed += 0.1;
+
+vert_speed += 0.3;
 hori_speed = 0;
-if (grabbed_corpse != noone && !instance_exists(grabbed_corpse)) release_corpse();
-if (control_enabled && keyboard_check_pressed(ord("E"))) {
-    if (grabbed_corpse != noone) {
-        release_corpse();
-    } else {
-        var _nearest_distance = infinity;
-        for (var _i = 0; _i < instance_number(obj_corpse); _i++) {
-            var _corpse = instance_find(obj_corpse, _i);
-            if (!corpse_in_range(_corpse)) continue;
-            var _distance = point_distance((bbox_left + bbox_right) / 2, bbox_bottom,
-                (_corpse.bbox_left + _corpse.bbox_right) / 2, _corpse.bbox_bottom);
-            if (_distance < _nearest_distance) {
-                _nearest_distance = _distance;
-                grabbed_corpse = _corpse;
-            }
-        }
-    }
-}
 
-if (control_enabled) {
-    var _move_speed = grabbed_corpse != noone ? walk_speed * 0.9
-        : (keyboard_check(vk_shift) ? running_speed : walk_speed);
-    if (keyboard_check(ord("A"))) hori_speed = -_move_speed;
-    if (keyboard_check(ord("D"))) hori_speed = _move_speed;
-}
-
-// Ground contact must not consume an upward impulse or replace it with a jump.
-if vert_speed >= 0 && place_meeting(x, y+1, obj_solid)
+var _input_vector = 0;
+if (keyboard_check(ord("A")) && keyboard_check(vk_shift))
 {
-	vert_speed = 0;
-	if control_enabled && grabbed_corpse == noone
-        && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W")))
-	{
-		vert_speed = -jump_power;
-	}
+	_input_vector = -running_speed;
+} 
+else if (keyboard_check(ord("A")))
+{
+	_input_vector = -walk_speed;
 }
 
-// Input remains active while the external horizontal impulse fades out.
+if (keyboard_check(ord("D")) && keyboard_check(vk_shift))
+{
+	_input_vector = running_speed;
+}
+else if (keyboard_check(ord("D")))
+{
+	_input_vector = walk_speed;
+}
+
+var _move_dir = sign(_input_vector);
+
+
+
+switch (state)
+{
+	case "idle":
+		hori_speed = _input_vector;
+		if (_input_vector != 0)
+		{
+			facing = sign(_input_vector);
+			image_xscale = facing;
+		}
+
+	
+		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
+		{
+			vert_speed = 0;
+			if (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W")))
+			{
+				vert_speed = -jump_power;
+			}
+		}
+
+
+		if (keyboard_check_pressed(ord("F")))
+		{
+			var _probe_dist = 10;
+			var _probe_x1 = x;
+			var _probe_x2 = x + (facing * _probe_dist);
+			
+			var _left   = min(_probe_x1, _probe_x2);
+			var _right  = max(_probe_x1, _probe_x2);
+			var _top    = bbox_top + 4;
+			var _bottom = bbox_bottom - 4;
+			
+			var _corpse = collision_rectangle(_left, _top, _right, _bottom, obj_deadman_interactable, false, true);
+			var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable, false, true);
+			
+			if (_corpse != noone)
+			{
+				state = "dragging";
+				dragging_target = _corpse;
+			}
+			else if (_box != noone)
+			{
+				state = "pushing";
+				pushing_target = _box;				
+			}
+		}
+		break;
+
+
+	case "dragging":
+		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
+		{
+			vert_speed = 0;
+		}
+
+		if (!keyboard_check(ord("F")) || !instance_exists(dragging_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
+		{
+			state = "idle";
+			dragging_target = noone;
+			break;
+		}
+
+		hori_speed = _move_dir * (walk_speed * 0.5);
+		image_xscale = facing;
+		break;
+
+
+	case "pushing":
+		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
+		{
+			vert_speed = 0;
+		}
+
+		if (!keyboard_check(ord("F")) || !instance_exists(pushing_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
+		{
+			state = "idle";
+			pushing_target = noone;
+			break;
+		}
+
+		hori_speed = _move_dir * (walk_speed * 0.5);
+		image_xscale = facing;
+		break;
+}
+
+
+
 hori_speed += knockback_hori_speed;
 knockback_hori_speed = sign(knockback_hori_speed) * max(0, abs(knockback_hori_speed) - 0.1);
-var _previous_x = x;
-move_and_collide(hori_speed, vert_speed, obj_solid)
-if (instance_exists(grabbed_corpse)) {
-    var _actual_dx = x - _previous_x;
-    // Each frame stands alone: blocked motion is discarded, with no vertical correction.
-    with (grabbed_corpse) move_and_collide(_actual_dx, 0, obj_solid, 4, 0, 0, -1, 0);
-}
 
-if place_meeting(x, y, obj_flag)
+
+var _held_obj = noone;
+if (state == "dragging" && instance_exists(dragging_target)) _held_obj = dragging_target;
+if (state == "pushing"  && instance_exists(pushing_target))  _held_obj = pushing_target;
+
+if (_held_obj != noone)
 {
-	room_goto_next()
+	var _move_sign = sign(hori_speed);
+	var _total_dist = abs(hori_speed);
+	
+	while (_total_dist > 0 && _move_sign != 0)
+	{
+		var _step = min(1, _total_dist) * _move_sign;
+		_total_dist -= 1;
+
+
+		var _saved_obj_y = _held_obj.y;
+		_held_obj.y -= 100000;
+		var _player_blocked = place_meeting(x + _step, y, obj_solid);
+		_held_obj.y = _saved_obj_y;
+
+
+		var _saved_player_y = y;
+		y -= 100000;
+		var _obj_blocked = false;
+		with (_held_obj)
+		{
+			_obj_blocked = place_meeting(x + _step, round(y) - 1, obj_solid);
+		}
+		y = _saved_player_y;
+
+
+		if (!_player_blocked && !_obj_blocked)
+		{
+			x += _step;
+			_held_obj.x += _step;
+		}
+		else
+		{
+			hori_speed = 0;
+			break;
+		}
+	}
+}
+else
+{
+
+	if (place_meeting(x + hori_speed, y, obj_solid))
+	{
+		while (!place_meeting(x + sign(hori_speed), y, obj_solid))
+		{
+			x += sign(hori_speed);
+		}
+		hori_speed = 0;
+	}
+	x += hori_speed;
 }
 
+
+
+if (_held_obj != noone) _held_obj.y -= 100000;
+
+if (place_meeting(x, y + vert_speed, obj_solid))
+{
+	while (!place_meeting(x, y + sign(vert_speed), obj_solid))
+	{
+		y += sign(vert_speed);
+	}
+	vert_speed = 0;
+}
+y += vert_speed;
+
+if (_held_obj != noone) _held_obj.y += 100000;
+
+
+
+if (place_meeting(x, y, obj_flag))
+{
+	room_goto_next();
+}
+
+if (place_meeting(x, y, obj_spike))
+{
+	room_restart();
 var _checkpoint = instance_place(x, y, obj_checkpoint);
 if (_checkpoint != noone && !_checkpoint.activated) {
     _checkpoint.activated = true;

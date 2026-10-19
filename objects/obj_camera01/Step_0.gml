@@ -1,8 +1,8 @@
 
 if (follow != noone)
 {
-	x_target = follow.x;
-	y_target = follow.y;
+    x_target = clamp(follow.x, camera_width * 0.5, room_width - camera_width * 0.5);
+    y_target = clamp(follow.y, camera_height * 0.5, room_height - camera_height * 0.5);
 }
 
 x += (x_target-x)/25;
