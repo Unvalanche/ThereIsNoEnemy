@@ -2,7 +2,7 @@ window_set_size(1280, 720)
 
 walk_speed = 2;       
 running_speed = 3;    
-jump_power = 4;       
+jump_power = 5;       
 
 
 hori_speed = 0;           
