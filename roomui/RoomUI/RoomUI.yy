@@ -1,0 +1,35 @@
+{
+  "$GMRoomUI":"",
+  "%Name":"RoomUI",
+  "children":[
+    {"$GMRUILayer":"v1","%Name":"ui_dialogue_options","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"ui_dialogue_options_frame","alignItems":2,"children":[
+            {"$GMRFlexPanel":"","%Name":"ui_dialogue_options_flex_panel","alignItems":2,"children":[
+                {"$GMRFlexPanel":"","%Name":"dialogue_option_0","alignItems":2,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_4549EDFA","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4549EDFA","objectId":{"name":"obj_dialogue_option","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+                  ],"flexDirection":0,"height":{"unit":1,"value":84.0,},"justifyContent":1,"name":"dialogue_option_0","nodeColour":4294076488,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":720.0,},},
+                {"$GMRFlexPanel":"","%Name":"dialogue_option_1","alignItems":2,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_35DF444C","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_35DF444C","objectId":{"name":"obj_dialogue_option","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"properties":[
+                        {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_dialogue_option","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"propertyId":{"name":"slot","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1",},
+                      ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+                  ],"flexDirection":0,"height":{"unit":1,"value":84.0,},"justifyContent":1,"name":"dialogue_option_1","nodeColour":4294076488,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":720.0,},},
+                {"$GMRFlexPanel":"","%Name":"dialogue_option_2","alignItems":2,"children":[
+                    {"$GMRInstance":"v4","%Name":"inst_461BBC23","colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps","stretchHeight":true,"stretchWidth":true,},"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_461BBC23","objectId":{"name":"obj_dialogue_option","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"properties":[
+                        {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_dialogue_option","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"propertyId":{"name":"slot","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
+                      ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+                  ],"flexDirection":0,"height":{"unit":1,"value":84.0,},"justifyContent":1,"name":"dialogue_option_2","nodeColour":4294076488,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":720.0,},},
+              ],"flexDirection":0,"gapColumn":8.0,"gapRow":8.0,"height":{"unit":3,"value":100.0,},"justifyContent":1,"name":"ui_dialogue_options_flex_panel","nodeColour":4282931954,"positionBottom":{"unit":1,"value":16.0,},"positionLeft":{"unit":1,"value":16.0,},"positionType":2,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":720.0,},},
+          ],"flexDirection":0,"height":{"unit":1,"value":720.0,},"justifyContent":1,"name":"ui_dialogue_options_frame","nodeColour":4282931954,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":1280.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"ui_dialogue_options","nodeColour":4294068413,"resourceType":"GMRUILayer","resourceVersion":"2.0","visible":false,},
+  ],
+  "locked":false,
+  "name":"RoomUI",
+  "parent":{
+    "name":"ThereIsNoEnemy",
+    "path":"ThereIsNoEnemy.yyp",
+  },
+  "resourceType":"GMRoomUI",
+  "resourceVersion":"2.0",
+  "viewspaceChildren":[],
+  "visible":true,
+}

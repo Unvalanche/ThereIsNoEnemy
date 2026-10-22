@@ -1,0 +1,38 @@
+title: Opening
+---
+Where is everyone?
+<<stop>>
+===
+
+
+title: Bombs
+---
+Bombs start falling
+<<stop>>
+===
+
+title: Dialogue
+---
+Doctor: Headaches, no sleep, sudden sweats... but I see no clear physical illness.
+-> I just want to know what this condition actually is.
+    Doctor: I understand you want an answer.
+    Doctor: Some people who've been in combat take longer to readjust.
+-> I've been back for two years! How much longer?
+    Doctor: I know you're frustrated, but you need to calm down a bit.
+    Doctor: I don't know. Only you know.
+-> So I'm not sick.
+    Doctor: I didn't say that.
+    Doctor: I can only treat the symptoms I can confirm.
+Doctor: Anyway, painkillers help your headache a little, right?
+A little.
+Doctor: I'll prescribe some more. Get some rest, and cut back on drinking.
+Doctor: That's all I can do for now.
+<<stop>>
+===
+
+title: End
+---
+[shake]BOOM![/shake]
+Act I complete
+<<stop>>
+===
