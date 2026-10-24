@@ -213,10 +213,6 @@ if (place_meeting(x, y, obj_flag))
 	room_goto_next();
 }
 
-if (place_meeting(x, y, obj_spike))
-{
-	room_restart();
-}
 var _checkpoint = instance_place(x, y, obj_checkpoint);
 if (_checkpoint != noone && !_checkpoint.activated) {
     _checkpoint.activated = true;
