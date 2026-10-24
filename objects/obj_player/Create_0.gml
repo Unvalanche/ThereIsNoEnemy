@@ -39,10 +39,16 @@ set_control_enabled = function(_enabled) {
 // The room start position is the first checkpoint; leaving the room discards it.
 checkpoint_x = x;
 checkpoint_y = y;
-// Respawn only moves the player; the room and story state are kept.
+// Respawn releases the grab and resets pushables and tripwires; the story state is kept.
 respawn = function() {
     x = checkpoint_x;
     y = checkpoint_y;
     vert_speed = 0;
     knockback_hori_speed = 0;
+    state = "idle";
+    dragging_target = noone;
+    pushing_target = noone;
+    with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
+    with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
+    with (obj_tripwire) { armed = true; visible = true; }
 };
