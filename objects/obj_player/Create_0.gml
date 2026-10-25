@@ -1,9 +1,11 @@
 window_set_size(1280, 720)
 
+healthy = 1;
+
 walk_speed = 2;       
 running_speed = 3;    
 jump_power = 4;       
-
+death_coldown = game_get_speed(gamespeed_fps) * 3
 
 hori_speed = 0;           
 vert_speed = 0;           
