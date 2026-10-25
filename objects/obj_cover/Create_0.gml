@@ -1,0 +1,1 @@
+vert_speed = 0;

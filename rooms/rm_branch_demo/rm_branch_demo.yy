@@ -435,9 +435,6 @@
     {"name":"inst_story_blockout_bombs_branch","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},
     {"name":"inst_story_blockout_dialogue_branch","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},
     {"name":"inst_story_blockout_ending_branch","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},
-    {"name":"inst_4549EDFA","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_35DF444C","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_461BBC23","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
