@@ -10,7 +10,6 @@ var _input_enabled = !is_keyboard_used_debug_overlay();
 vert_speed += 0.3;
 hori_speed = 0;
 
-if healthy == 0 { state = "death"}
 
 var _input_vector = 0;
 if (_input_enabled && keyboard_check(ord("A")) && keyboard_check(vk_shift))
@@ -128,20 +127,6 @@ switch (state)
 		}
 		break;
 		
-	case "death":
-	    if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
-		{
-			vert_speed = 0;
-		}
-		death_coldown -= 1;
-		if death_coldown <= 0 
-		{
-			state ="idle"
-			respawn();
-			
-		}
-		
-		break;
 	
 }
 

@@ -13,10 +13,10 @@ if (trigger == false)
 else
 {
 	coldown -= 1;
-	var player_ = collision_rectangle(left_edge, top_edge, right_edge, bottom_edge, obj_player, false, true);
-	if (player_ != noone)
+	var _player = collision_rectangle(left_edge, top_edge, right_edge, bottom_edge, obj_player, false, true);
+	if (_player != noone && _player.state != "control_locked") 
 	{
-		player_.healthy -= hurt_value;
+		_player.respawn();
 	}
 	if (coldown <= 0)
 	{
@@ -24,6 +24,8 @@ else
 		coldown = game_get_speed(gamespeed_fps) * 3;
 	}
 }
+
+
 
 
 
