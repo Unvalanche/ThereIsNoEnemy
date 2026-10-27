@@ -261,6 +261,7 @@
     {"id":{"name":"draw_text_scribble","path":"scripts/draw_text_scribble/draw_text_scribble.yy",},},
     {"id":{"name":"IsChatterbox","path":"scripts/IsChatterbox/IsChatterbox.yy",},},
     {"id":{"name":"scr_chatterbox_commands","path":"scripts/scr_chatterbox_commands/scr_chatterbox_commands.yy",},},
+    {"id":{"name":"scr_config","path":"scripts/scr_config/scr_config.yy",},},
     {"id":{"name":"scr_room_fade","path":"scripts/scr_room_fade/scr_room_fade.yy",},},
     {"id":{"name":"scr_story_bomb","path":"scripts/scr_story_bomb/scr_story_bomb.yy",},},
     {"id":{"name":"scribble_add_macro","path":"scripts/scribble_add_macro/scribble_add_macro.yy",},},

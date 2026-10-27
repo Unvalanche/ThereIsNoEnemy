@@ -1,12 +1,12 @@
 window_set_size(1280, 720)
-
-walk_speed = 2;       
-running_speed = 3;    
-jump_power = 4;       
-death_coldown = game_get_speed(gamespeed_fps) * 3
+var _D_coldown = global.cfg.player_death_coldown;
+walk_speed = global.cfg.player_walk_speed;       
+running_speed = global.cfg.player_running_speed;    
+jump_power = global.cfg.player_jump_power;       
+death_coldown =  game_get_speed(gamespeed_fps) *  _D_coldown;
 
 hori_speed = 0;           
-vert_speed = 0;           
+vert_speed = global.cfg.player_vert_speed;           
 knockback_hori_speed = 0; 
 
 state = "idle";       

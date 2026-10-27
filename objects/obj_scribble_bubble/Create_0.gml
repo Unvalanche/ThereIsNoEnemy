@@ -3,7 +3,7 @@ state = "revealing";
 revealing_at_step_start = true;
 body = undefined;
 padding = 12;
-if (!variable_instance_exists(id, "hold_seconds")) hold_seconds = 3;
+if (!variable_instance_exists(id, "hold_seconds")) hold_seconds = global.cfg.speech_hold_seconds;
 remaining_seconds = hold_seconds;
 
 cancel = function() {
