@@ -1,6 +1,6 @@
 player = noone;
 bubble = noone;
-speech_hold_seconds = 3;
+speech_hold_seconds = global.cfg.speech_hold_seconds;
 // Options are open exactly while this layer is visible.
 options_layer = "ui_dialogue_options";
 option_highlight = 0;

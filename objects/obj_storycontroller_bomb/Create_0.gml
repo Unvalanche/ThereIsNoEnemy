@@ -1,7 +1,7 @@
 player = noone;
 bubble = noone;
 bomb = noone;
-speech_hold_seconds = 3;
+speech_hold_seconds = global.cfg.speech_hold_seconds;
 cinematic_started = false;
 locked_player = noone;
 command_wait = undefined;
