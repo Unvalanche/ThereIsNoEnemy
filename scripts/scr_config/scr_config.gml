@@ -1,11 +1,12 @@
 global.cfg = {
 	// player
-	// TODO: move player tuning values (walk/run speed, jump power, gravity, death cooldown) here
 	player_walk_speed : 2,      
 	player_running_speed : 3,  
 	player_jump_power : 4,
 	player_death_coldown : 3,
 	player_vert_speed : 0,
+	player_jump_buffer_frame : 6,
+	player_coyote_frame : 6,
 	// speech
 	speech_hold_seconds: 3,
 

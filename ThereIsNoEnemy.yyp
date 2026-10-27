@@ -379,9 +379,9 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"BlockOut","path":"rooms/BlockOut/BlockOut.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"rm_branch_demo","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},},
-    {"roomId":{"name":"BlockOut","path":"rooms/BlockOut/BlockOut.yy",},},
     {"roomId":{"name":"NarrativeDemo","path":"rooms/NarrativeDemo/NarrativeDemo.yy",},},
     {"roomId":{"name":"NarrativeDemo_next","path":"rooms/NarrativeDemo_next/NarrativeDemo_next.yy",},},
     {"roomId":{"name":"rm_bomb_demo","path":"rooms/rm_bomb_demo/rm_bomb_demo.yy",},},

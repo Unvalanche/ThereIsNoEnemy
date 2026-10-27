@@ -10,7 +10,14 @@ vert_speed = global.cfg.player_vert_speed;
 knockback_hori_speed = 0; 
 
 state = "idle";       
-facing = 1;           
+facing = 1;
+grounded = false;
+
+coyote_timer = 0;
+coyote_frame = global.cfg.player_coyote_frame;
+
+jump_buffer_timer = 0;
+jump_buffer_frame = global.cfg.player_jump_buffer_frame;
 
 
 dragging_target = noone; 
