@@ -32,6 +32,16 @@ else if (_input_enabled && keyboard_check(ord("D")))
 
 var _move_dir = sign(_input_vector);
 
+if (_input_enabled && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W"))))
+{
+	jump_buffer_timer = jump_buffer_frame;
+	
+}
+else
+{
+	jump_buffer_timer = max(0, jump_buffer_timer - 1)
+}
+
 
 
 switch (state)
@@ -45,13 +55,12 @@ switch (state)
 		}
 
 	
-		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
+		if (jump_buffer_timer > 0 && coyote_timer > 0)
 		{
-			vert_speed = 0;
-			if (_input_enabled && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W"))))
-			{
 				vert_speed = -jump_power;
-			}
+				jump_buffer_timer = 0;
+				coyote_timer = 0;
+			
 		}
 
 
@@ -84,10 +93,6 @@ switch (state)
 
 
 	case "dragging":
-		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
-		{
-			vert_speed = 0;
-		}
 
 		if (!keyboard_check(ord("F")) || !instance_exists(dragging_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
 		{
@@ -102,11 +107,7 @@ switch (state)
 
 
 	case "pushing":
-		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
-		{
-			vert_speed = 0;
-		}
-
+	
 		if (!keyboard_check(ord("F")) || !instance_exists(pushing_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
 		{
 			state = "idle";
@@ -197,17 +198,32 @@ else
 
 if (_held_obj != noone) _held_obj.y -= 100000;
 
+grounded = false;
+
 if (place_meeting(x, y + vert_speed, obj_solid))
 {
 	while (!place_meeting(x, y + sign(vert_speed), obj_solid))
 	{
 		y += sign(vert_speed);
 	}
+	if (vert_speed>0)
+	{
+		var _foot = collision_rectangle(bbox_left+1, bbox_top, bbox_right-1, bbox_bottom+1, obj_solid, false, true)
+		if (_foot != noone) {grounded = true}
+	}
 	vert_speed = 0;
 }
 y += vert_speed;
 
 if (_held_obj != noone) _held_obj.y += 100000;
+
+if (grounded)
+{
+	coyote_timer = coyote_frame;
+}else
+{
+	coyote_timer = max(0, coyote_timer-1);
+}
 
 
 

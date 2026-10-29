@@ -434,6 +434,9 @@
     {"name":"inst_story_blockout_bombs","path":"rooms/BlockOut/BlockOut.yy",},
     {"name":"inst_story_blockout_dialogue","path":"rooms/BlockOut/BlockOut.yy",},
     {"name":"inst_story_blockout_ending","path":"rooms/BlockOut/BlockOut.yy",},
+    {"name":"inst_4549EDFA","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_35DF444C","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_461BBC23","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
