@@ -5,9 +5,9 @@ speech_hold_seconds = 3;
 options_layer = "ui_dialogue_options";
 option_highlight = 0;
 
-ChatterboxLoadFromFile("storyfiles/branch_demo.chatter", "branch_demo");
+ChatterboxLoadFromFile("storyfiles/hospital.chatter", "hospital");
 
-vm = ChatterboxCreate("branch_demo", true, id);
+vm = ChatterboxCreate("hospital", true, id);
 
 show_options = function() {
     var _count = ChatterboxGetOptionCount(vm);

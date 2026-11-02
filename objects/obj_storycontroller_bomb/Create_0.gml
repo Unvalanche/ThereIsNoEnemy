@@ -11,7 +11,7 @@ bomb_story_cancel = function() {
     // Keep the source instance reference so room teardown cannot unlock the next player.
     if (instance_exists(locked_player)) locked_player.set_control_enabled(true);
     locked_player = noone;
-    bomb_command_cancel_wait();
+    story_command_cancel_wait();
     if (!ChatterboxIsStopped(vm)) ChatterboxStop(vm);
     if (instance_exists(bubble)) {
         bubble.cancel();
@@ -22,5 +22,5 @@ bomb_story_cancel = function() {
     bomb = noone;
 };
 chatterbox_commands_register();
-ChatterboxLoadFromFile("storyfiles/bomb_hospital.chatter", "bomb_hospital");
-vm = ChatterboxCreate("bomb_hospital", true, id);
+ChatterboxLoadFromFile("storyfiles/battlefield.chatter", "battlefield");
+vm = ChatterboxCreate("battlefield", true, id);

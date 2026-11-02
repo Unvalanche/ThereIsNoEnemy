@@ -19,10 +19,10 @@ Keep going.
 
 title: Ending
 ---
-<<DropBombBehindPlayer()>>
-<<ExplodeBomb()>>
-<<SetPlayerControlEnabled(false)>>
-<<KnockbackPlayer(12, -6)>>
-<<Delay(0.45)>>
-<<TransitionToRoom("rm_hospital_demo", 0.8, 0.8, 1.0)>>
+<<bomb_drop()>>
+<<bomb_explode()>>
+<<player_setcontrol(false)>>
+<<player_knockback(12, -6)>>
+<<story_delay(0.45)>>
+<<room_transition_fade("rm_hospital_demo", 0.8, 0.8, 1.0)>>
 ===

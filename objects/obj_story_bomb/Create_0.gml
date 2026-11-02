@@ -12,7 +12,7 @@ explosion_seconds = 0.3;
 explosion_grow_seconds = 0.1;
 explode = function() {
     if (state != "landed") {
-        show_error("ExplodeBomb: story bomb has not landed", true);
+        show_error("bomb_explode: story bomb has not landed", true);
         return;
     }
     state = "exploding";

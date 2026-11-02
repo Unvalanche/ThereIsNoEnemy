@@ -1,10 +1,10 @@
 function story_bomb_create(_player, _on_landed = undefined) {
     if (!instance_exists(_player)) {
-        show_error("DropBombBehindPlayer: required player is missing", true);
+        show_error("bomb_drop: required player is missing", true);
         return noone;
     }
     if (instance_exists(obj_story_bomb)) {
-        show_error("DropBombBehindPlayer: a story bomb already exists", true);
+        show_error("bomb_drop: a story bomb already exists", true);
         return noone;
     }
     // Start just above the visible view so ceilings outside the camera cannot catch the bomb.
