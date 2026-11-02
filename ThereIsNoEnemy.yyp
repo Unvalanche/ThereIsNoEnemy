@@ -87,6 +87,7 @@
     {"id":{"name":"obj_storycontroller_branch","path":"objects/obj_storycontroller_branch/obj_storycontroller_branch.yy",},},
     {"id":{"name":"obj_storycontroller_level01","path":"objects/obj_storycontroller_level01/obj_storycontroller_level01.yy",},},
     {"id":{"name":"obj_tripwire","path":"objects/obj_tripwire/obj_tripwire.yy",},},
+    {"id":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
     {"id":{"name":"BlockOut","path":"rooms/BlockOut/BlockOut.yy",},},
     {"id":{"name":"NarrativeDemo_next","path":"rooms/NarrativeDemo_next/NarrativeDemo_next.yy",},},
     {"id":{"name":"NarrativeDemo","path":"rooms/NarrativeDemo/NarrativeDemo.yy",},},
@@ -394,6 +395,7 @@
     {"roomId":{"name":"rm_bomb_demo","path":"rooms/rm_bomb_demo/rm_bomb_demo.yy",},},
     {"roomId":{"name":"rm_hospital_demo","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},},
     {"roomId":{"name":"rm_test_tripwire","path":"rooms/rm_test_tripwire/rm_test_tripwire.yy",},},
+    {"roomId":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
