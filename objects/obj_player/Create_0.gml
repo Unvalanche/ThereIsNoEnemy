@@ -1,16 +1,23 @@
 window_set_size(1280, 720)
-
-walk_speed = 2;       
-running_speed = 3;    
-jump_power = 4;       
-
+var _D_coldown = global.cfg.player_death_coldown;
+walk_speed = global.cfg.player_walk_speed;       
+running_speed = global.cfg.player_running_speed;    
+jump_power = global.cfg.player_jump_power;       
+death_coldown =  game_get_speed(gamespeed_fps) *  _D_coldown;
 
 hori_speed = 0;           
-vert_speed = 0;           
+vert_speed = global.cfg.player_vert_speed;           
 knockback_hori_speed = 0; 
 
 state = "idle";       
-facing = 1;           
+facing = 1;
+grounded = false;
+
+coyote_timer = 0;
+coyote_frame = global.cfg.player_coyote_frame;
+
+jump_buffer_timer = 0;
+jump_buffer_frame = global.cfg.player_jump_buffer_frame;
 
 
 dragging_target = noone; 
@@ -39,10 +46,16 @@ set_control_enabled = function(_enabled) {
 // The room start position is the first checkpoint; leaving the room discards it.
 checkpoint_x = x;
 checkpoint_y = y;
-// Respawn only moves the player; the room and story state are kept.
+// Respawn releases the grab and resets pushables and tripwires; the story state is kept.
 respawn = function() {
     x = checkpoint_x;
     y = checkpoint_y;
     vert_speed = 0;
     knockback_hori_speed = 0;
+    state = "idle";
+    dragging_target = noone;
+    pushing_target = noone;
+    with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
+    with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
+    with (obj_tripwire) { armed = true; visible = true; }
 };

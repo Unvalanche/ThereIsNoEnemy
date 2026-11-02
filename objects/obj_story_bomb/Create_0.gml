@@ -7,9 +7,9 @@ image_speed = 0;
 image_index = 0;
 elapsed = 0;
 state = "dropping";
-explosion_diameter = 160;
-explosion_seconds = 0.3;
-explosion_grow_seconds = 0.1;
+explosion_diameter = global.cfg.bomb_explosion_diameter;
+explosion_seconds = global.cfg.bomb_explosion_seconds;
+explosion_grow_seconds = global.cfg.bomb_explosion_grow_seconds;
 explode = function() {
     if (state != "landed") {
         show_error("bomb_explode: story bomb has not landed", true);
