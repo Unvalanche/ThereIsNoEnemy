@@ -435,6 +435,9 @@
     {"name":"inst_story_blockout_bombs_branch","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},
     {"name":"inst_story_blockout_dialogue_branch","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},
     {"name":"inst_story_blockout_ending_branch","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},
+    {"name":"inst_4549EDFA","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_35DF444C","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_461BBC23","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -865,7 +868,9 @@
         {"$GMRInstance":"v4","%Name":"inst_npc_doctor","colour":4286611711,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_npc_doctor","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"speaker","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Doctor",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":720.0,"y":824.0,},
-        {"$GMRInstance":"v4","%Name":"inst_story_blockout_controller_branch","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_story_blockout_controller_branch","objectId":{"name":"obj_storycontroller_branch","path":"objects/obj_storycontroller_branch/obj_storycontroller_branch.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_story_blockout_controller_branch","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_story_blockout_controller_branch","objectId":{"name":"obj_storycontroller","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_storycontroller","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"propertyId":{"name":"story_file","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"hospital.chatter",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_story_blockout_opening_branch","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_story_blockout_opening_branch","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Opening",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":62.5,"x":32.0,"y":0.0,},

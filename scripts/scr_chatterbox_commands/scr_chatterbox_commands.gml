@@ -1,5 +1,5 @@
 // Central entry point for project-defined Chatterbox commands; add implementations and registrations here.
-// Chatterbox calls commands in the VM host instance scope; obj_storycontroller_bomb currently initializes the required state.
+// Chatterbox calls commands in the VM host instance scope; obj_storycontroller initializes the required state.
 // Command names follow subject_action_detail (lowercase, no underscores inside a part); keep same-subject commands together.
 
 /// @description Call from the story controller Create event before running any nodes to register this Script's public commands.
