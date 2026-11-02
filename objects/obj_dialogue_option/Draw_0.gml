@@ -1,5 +1,5 @@
-// Options live in the room's branch controller; this box only shows its slot.
-var _controller = instance_find(obj_storycontroller_branch, 0);
+// Options live in the room's story controller; this box only shows its slot.
+var _controller = instance_find(obj_storycontroller, 0);
 if (_controller == noone || slot >= ChatterboxGetOptionCount(_controller.vm)) exit;
 
 var _padding = 12;

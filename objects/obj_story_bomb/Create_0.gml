@@ -12,7 +12,7 @@ explosion_seconds = global.cfg.bomb_explosion_seconds;
 explosion_grow_seconds = global.cfg.bomb_explosion_grow_seconds;
 explode = function() {
     if (state != "landed") {
-        show_error("ExplodeBomb: story bomb has not landed", true);
+        show_error("bomb_explode: story bomb has not landed", true);
         return;
     }
     state = "exploding";

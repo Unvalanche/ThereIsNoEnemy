@@ -4,7 +4,7 @@ if (state == "dropping") {
         state = "landed";
         if (!is_undefined(on_landed)) on_landed();
     } else if (y > room_height) {
-        show_error("DropBombBehindPlayer: landing ground disappeared during drop", true);
+        show_error("bomb_drop: landing ground disappeared during drop", true);
     }
 } 
 
