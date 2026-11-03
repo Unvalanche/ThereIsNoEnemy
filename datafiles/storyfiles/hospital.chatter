@@ -13,6 +13,7 @@ Bombs start falling
 
 title: Dialogue
 ---
+<<player_setcontrol(false)>>
 Doctor: Headaches, no sleep, sudden sweats... but I see no clear physical illness.
 -> I just want to know what this condition actually is.
     Doctor: I understand you want an answer.
@@ -27,6 +28,7 @@ Doctor: Anyway, painkillers help your headache a little, right?
 A little.
 Doctor: I'll prescribe some more. Get some rest, and cut back on drinking.
 Doctor: That's all I can do for now.
+<<player_setcontrol(true)>>
 <<stop>>
 ===
 

@@ -133,6 +133,10 @@
     {"name":"inst_4C48B7E6","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_7F37CA85","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_46A4490F","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
+    {"name":"inst_hosp_camera","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
+    {"name":"inst_hosp_story_controller","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
+    {"name":"inst_hosp_npc_doctor","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
+    {"name":"inst_hosp_trigger_dialogue","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -264,6 +268,16 @@
         {"$GMRInstance":"v4","%Name":"inst_1B841F74","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1B841F74","objectId":{"name":"obj_solid","path":"objects/obj_solid/obj_solid.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":32.0,"y":336.0,},
         {"$GMRInstance":"v4","%Name":"inst_7F37CA85","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7F37CA85","objectId":{"name":"obj_solid","path":"objects/obj_solid/obj_solid.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":656.0,"y":288.0,},
         {"$GMRInstance":"v4","%Name":"inst_46A4490F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_46A4490F","objectId":{"name":"obj_solid","path":"objects/obj_solid/obj_solid.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":656.0,"y":272.0,},
+        {"$GMRInstance":"v4","%Name":"inst_hosp_camera","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_camera","objectId":{"name":"obj_camera01","path":"objects/obj_camera01/obj_camera01.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":180.0,},
+        {"$GMRInstance":"v4","%Name":"inst_hosp_story_controller","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_story_controller","objectId":{"name":"obj_storycontroller","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_storycontroller","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"propertyId":{"name":"story_file","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"hospital.chatter",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_hosp_npc_doctor","colour":4286611711,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_npc_doctor","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"speaker","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Doctor",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":208.0,"y":136.0,},
+        {"$GMRInstance":"v4","%Name":"inst_hosp_trigger_dialogue","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_trigger_dialogue","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Dialogue",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":45.0,"x":144.0,"y":0.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Furniture_2","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Furniture_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":180,"SerialiseWidth":320,"TileCompressedData":[
           -2943,-2147483648,1,0,-2228,-2147483648,10,1885,1886,1887,1888,1889,1890,1891,1892,1893,1894,-310,-2147483648,
@@ -1075,7 +1089,7 @@
   },
   "sequenceId":null,
   "views":[
-    {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
+    {"hborder":32,"hport":720,"hspeed":-1,"hview":360,"inherit":false,"objectId":null,"vborder":32,"visible":true,"vspeed":-1,"wport":1280,"wview":640,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
     {"hborder":32,"hport":768,"hspeed":-1,"hview":768,"inherit":false,"objectId":null,"vborder":32,"visible":false,"vspeed":-1,"wport":1366,"wview":1366,"xport":0,"xview":0,"yport":0,"yview":0,},
@@ -1087,7 +1101,7 @@
   "viewSettings":{
     "clearDisplayBuffer":true,
     "clearViewBackground":false,
-    "enableViews":false,
+    "enableViews":true,
     "inheritViewSettings":false,
   },
   "volume":1.0,
