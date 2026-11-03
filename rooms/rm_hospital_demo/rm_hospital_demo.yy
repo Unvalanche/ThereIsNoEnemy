@@ -135,8 +135,8 @@
     {"name":"inst_46A4490F","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_hosp_camera","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_hosp_story_controller","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
-    {"name":"inst_hosp_npc_doctor","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_hosp_trigger_dialogue","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
+    {"name":"inst_5350B789","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -272,12 +272,12 @@
         {"$GMRInstance":"v4","%Name":"inst_hosp_story_controller","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_story_controller","objectId":{"name":"obj_storycontroller","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_storycontroller","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"propertyId":{"name":"story_file","path":"objects/obj_storycontroller/obj_storycontroller.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"hospital.chatter",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
-        {"$GMRInstance":"v4","%Name":"inst_hosp_npc_doctor","colour":4286611711,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_npc_doctor","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"speaker","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Doctor",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":208.0,"y":136.0,},
         {"$GMRInstance":"v4","%Name":"inst_hosp_trigger_dialogue","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_trigger_dialogue","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Dialogue",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":45.0,"x":144.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5350B789","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5350B789","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"speaker","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Doctor",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":216.0,"y":136.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Furniture_2","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Furniture_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":180,"SerialiseWidth":320,"TileCompressedData":[
           -2943,-2147483648,1,0,-2228,-2147483648,10,1885,1886,1887,1888,1889,1890,1891,1892,1893,1894,-310,-2147483648,
