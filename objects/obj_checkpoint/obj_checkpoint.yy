@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_story_trigger",
+    "path":"sprites/spr_story_trigger/spr_story_trigger.yy",
+  },
   "spriteMaskId":null,
   "visible":false,
 }
