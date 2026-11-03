@@ -1,8 +1,8 @@
 // End Step observes this frame's movement before resolving old dialogue.
 if (!instance_exists(player)) exit;
 var _reached = "";
-// A command wait or a control lock cannot be interrupted; an ignored trigger stays unfired.
-if (is_undefined(command_wait) && player.state != "control_locked") {
+// A command wait, a control lock or a death cannot be interrupted; an ignored trigger stays unfired.
+if (is_undefined(command_wait) && player.state != "control_locked" && player.state != "dying") {
     // The controller has no mask, so the trigger is queried with the player's mask.
     var _trigger = noone;
     with (player) _trigger = instance_place(x, y, obj_story_trigger);

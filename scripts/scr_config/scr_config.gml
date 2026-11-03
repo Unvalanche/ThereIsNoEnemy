@@ -7,6 +7,10 @@ global.cfg = {
 	player_vert_speed : 0,
 	player_jump_buffer_frame : 6,
 	player_coyote_frame : 6,
+	// death fade, in seconds
+	respawn_fade_out : 0.4,
+	respawn_black_hold : 0.3,
+	respawn_fade_in : 0.4,
 	// speech
 	speech_hold_seconds: 3,
 

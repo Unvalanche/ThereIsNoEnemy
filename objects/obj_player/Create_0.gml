@@ -46,16 +46,31 @@ set_control_enabled = function(_enabled) {
 // The room start position is the first checkpoint; leaving the room discards it.
 checkpoint_x = x;
 checkpoint_y = y;
-// Respawn releases the grab and resets pushables and tripwires; the story state is kept.
+// Death fades to black; the player keeps falling but cannot act or die again until the fade-in ends.
 respawn = function() {
+    if (state == "dying") return;
+    state = "dying";
+    knockback_hori_speed = 0;
+    dragging_target = noone;
+    pushing_target = noone;
+    instance_create_depth(0, 0, -15000, obj_room_fade, {
+        target_room: noone, fade_out: global.cfg.respawn_fade_out,
+        black_hold: global.cfg.respawn_black_hold, fade_in: global.cfg.respawn_fade_in,
+        on_black: respawn_at_checkpoint, on_done: respawn_finish });
+};
+// Runs at full black: releases the grab and resets pushables and tripwires; the story state is kept.
+respawn_at_checkpoint = function() {
     x = checkpoint_x;
     y = checkpoint_y;
     vert_speed = 0;
     knockback_hori_speed = 0;
-    state = "idle";
     dragging_target = noone;
     pushing_target = noone;
     with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_tripwire) { armed = true; visible = true; }
+};
+// A story control lock taken during the fade is kept.
+respawn_finish = function() {
+    if (state == "dying") state = "idle";
 };

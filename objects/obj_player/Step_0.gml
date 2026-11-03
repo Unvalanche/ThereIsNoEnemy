@@ -121,6 +121,7 @@ switch (state)
 
 
 	case "control_locked":
+	case "dying":
 		// No movement, jump or grab; gravity and knockback below still apply.
 		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
 		{
@@ -227,6 +228,9 @@ if (grounded)
 
 
 
+// A dying player falling through the level must not finish it, take checkpoints or die again.
+if (state == "dying") exit;
+
 if (place_meeting(x, y, obj_flag))
 {
 	room_goto_next();
@@ -240,4 +244,4 @@ if (_checkpoint != noone && !_checkpoint.activated) {
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
-if (state != "control_locked" && place_meeting(x, y, obj_spike)) respawn();
+if (state != "control_locked" && (place_meeting(x, y, obj_spike) || place_meeting(x, y, obj_water))) respawn();
