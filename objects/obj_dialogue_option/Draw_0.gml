@@ -2,9 +2,8 @@
 var _controller = instance_find(obj_storycontroller, 0);
 if (_controller == noone || slot >= ChatterboxGetOptionCount(_controller.vm)) exit;
 
-var _padding = 12;
-// Matches the bubble text in BlockOut (640 camera in a 1280 viewport); padding is not scaled.
-var _scale = 2;
+var _padding = global.cfg.dialogue_option_padding;
+var _scale = global.cfg.dialogue_option_text_scale;
 image_index = slot == _controller.option_highlight;
 draw_sprite_stretched(sprite_index, image_index, x, y, sprite_width, sprite_height);
 scribble(ChatterboxGetOption(_controller.vm, slot))

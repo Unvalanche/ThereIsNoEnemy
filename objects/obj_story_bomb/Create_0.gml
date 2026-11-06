@@ -7,6 +7,7 @@ image_speed = 0;
 image_index = 0;
 elapsed = 0;
 state = "dropping";
+fall_speed = global.cfg.bomb_fall_speed;
 explosion_diameter = global.cfg.bomb_explosion_diameter;
 explosion_seconds = global.cfg.bomb_explosion_seconds;
 explosion_grow_seconds = global.cfg.bomb_explosion_grow_seconds;

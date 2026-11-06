@@ -17,8 +17,13 @@ global.cfg = {
 	elevator_fade_in : 0.4,
 	// speech
 	speech_hold_seconds: 3,
+	// dialogue option box; padding in GUI pixels, not scaled
+	dialogue_option_padding: 12,
+	// 2 matches the bubble text in BlockOut (640 camera in a 1280 viewport)
+	dialogue_option_text_scale: 2,
 
 	// bomb
+	bomb_fall_speed: 36,   // pixels per frame
 	bomb_explosion_diameter: 160,
 	bomb_explosion_seconds: 0.3,
 	bomb_explosion_grow_seconds: 0.1,
