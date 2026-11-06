@@ -228,6 +228,14 @@ if (grounded)
 
 
 
+// An elevator works once per entry; entering it while dying, locked or during a fade also uses up the entry.
+var _elevator = instance_place(x, y, obj_elevator);
+with (obj_elevator) if (id != _elevator) armed = true;
+if (_elevator != noone && _elevator.armed) {
+    _elevator.armed = false;
+    if (state != "dying" && state != "control_locked" && !instance_exists(obj_room_fade)) ride_elevator(_elevator.target);
+}
+
 // A dying player falling through the level must not finish it, take checkpoints or die again.
 if (state == "dying") exit;
 

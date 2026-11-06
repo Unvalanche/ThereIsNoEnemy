@@ -46,17 +46,38 @@ set_control_enabled = function(_enabled) {
 // The room start position is the first checkpoint; leaving the room discards it.
 checkpoint_x = x;
 checkpoint_y = y;
-// Death fades to black; the player keeps falling but cannot act or die again until the fade-in ends.
-respawn = function() {
+// Death and the elevator share this black fade: the player keeps falling but cannot act, die,
+// take checkpoints or story triggers until the fade-in ends.
+black_fade = function(_fade_out, _black_hold, _fade_in, _on_black) {
     if (state == "dying") return;
     state = "dying";
     knockback_hori_speed = 0;
     dragging_target = noone;
     pushing_target = noone;
     instance_create_depth(0, 0, -15000, obj_room_fade, {
-        target_room: noone, fade_out: global.cfg.respawn_fade_out,
-        black_hold: global.cfg.respawn_black_hold, fade_in: global.cfg.respawn_fade_in,
-        on_black: respawn_at_checkpoint, on_done: respawn_finish });
+        target_room: noone, fade_out: _fade_out, black_hold: _black_hold, fade_in: _fade_in,
+        on_black: _on_black, on_done: respawn_finish });
+};
+respawn = function() {
+    black_fade(global.cfg.respawn_fade_out, global.cfg.respawn_black_hold,
+        global.cfg.respawn_fade_in, respawn_at_checkpoint);
+};
+elevator_target = noone;
+ride_elevator = function(_target) {
+    if (!instance_exists(_target) || _target.object_index != obj_elevator) {
+        show_error("obj_elevator: target must be another obj_elevator in this Room", true);
+        return;
+    }
+    elevator_target = _target;
+    black_fade(global.cfg.elevator_fade_out, global.cfg.elevator_black_hold,
+        global.cfg.elevator_fade_in, elevator_arrive);
+};
+// Arriving inside the target does not ride it; the player must leave it first.
+elevator_arrive = function() {
+    x = elevator_target.x;
+    y = elevator_target.y;
+    vert_speed = 0;
+    elevator_target.armed = false;
 };
 // Runs at full black: releases the grab and resets pushables and tripwires; the story state is kept.
 respawn_at_checkpoint = function() {

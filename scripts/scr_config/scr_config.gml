@@ -11,6 +11,10 @@ global.cfg = {
 	respawn_fade_out : 0.4,
 	respawn_black_hold : 0.3,
 	respawn_fade_in : 0.4,
+	// elevator fade, in seconds
+	elevator_fade_out : 0.4,
+	elevator_black_hold : 0.3,
+	elevator_fade_in : 0.4,
 	// speech
 	speech_hold_seconds: 3,
 

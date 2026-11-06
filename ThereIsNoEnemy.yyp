@@ -74,6 +74,7 @@
     {"id":{"name":"obj_cover","path":"objects/obj_cover/obj_cover.yy",},},
     {"id":{"name":"obj_deadman_interactable","path":"objects/obj_deadman_interactable/obj_deadman_interactable.yy",},},
     {"id":{"name":"obj_dialogue_option","path":"objects/obj_dialogue_option/obj_dialogue_option.yy",},},
+    {"id":{"name":"obj_elevator","path":"objects/obj_elevator/obj_elevator.yy",},},
     {"id":{"name":"obj_flag","path":"objects/obj_flag/obj_flag.yy",},},
     {"id":{"name":"obj_gunfire_zone","path":"objects/obj_gunfire_zone/obj_gunfire_zone.yy",},},
     {"id":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},},
