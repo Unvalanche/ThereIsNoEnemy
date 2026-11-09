@@ -244,8 +244,9 @@ if (place_meeting(x, y, obj_flag))
 var _checkpoint = instance_place(x, y, obj_checkpoint);
 if (_checkpoint != noone && !_checkpoint.activated) {
     _checkpoint.activated = true;
-    checkpoint_x = _checkpoint.x;
-    checkpoint_y = _checkpoint.y;
+    // The player's origin is at its feet, so respawn at the checkpoint's bottom-center.
+    checkpoint_x = (_checkpoint.bbox_left + _checkpoint.bbox_right + 1) / 2;
+    checkpoint_y = _checkpoint.bbox_bottom + 1;
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
