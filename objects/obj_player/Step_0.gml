@@ -47,21 +47,22 @@ switch (state)
 			image_xscale = facing;
 		}
 		
-		 if (hori_speed == 0)
-        {
-            sprite_index = Idle;
-            image_index = 0;
-        }
-        else
-        {
-            sprite_index = Run;
-            image_speed = 0.5;
-        }
+		if (hori_speed == 0)
+		{
+			sprite_index = Idle;
+			image_index = 0;
+		}
+		else
+		{
+			sprite_index = Run;
+			image_speed = 0.5;
+		}
 	
 		if (jump_buffer_timer > 0 && coyote_timer > 0)
 		{
 				vert_speed = -jump_power;
 				state = "jumping";
+				image_index = 0;
 				jump_buffer_timer = 0;
 				coyote_timer = 0;
 			
@@ -109,7 +110,7 @@ switch (state)
             image_xscale = facing;
         }
 
-        if (grounded)
+        if (vert_speed >= 0 && grounded)
         {
             state = "idle";
         }
@@ -201,7 +202,7 @@ if (_held_obj != noone)
 
 		var _saved_obj_y = _held_obj.y;
 		_held_obj.y -= 100000;
-		var _player_blocked = place_meeting(x + _step, y-2, obj_solid);
+		var _player_blocked = place_meeting(x + _step, y, obj_solid);
 		_held_obj.y = _saved_obj_y;
 
 
@@ -230,28 +231,15 @@ if (_held_obj != noone)
 else
 {
 
-	if (place_meeting(x + hori_speed, y-2, obj_solid))
+	if (place_meeting(x + hori_speed, y-4, obj_solid))
 	{
-		while (!place_meeting(x + sign(hori_speed), y-2, obj_solid))
+		while (!place_meeting(x + sign(hori_speed), y-4, obj_solid))
 		{
 			x += sign(hori_speed);
 		}
 		hori_speed = 0;
 	}
 	x += hori_speed;
-	 if (state != "jumping")
-    {
-        if (hori_speed == 0)
-        {
-            sprite_index = Idle;
-            image_index = 0;
-        }
-        else
-        {
-            sprite_index = Run;
-            image_speed = 0.5;
-        }
-    }
 }
 
 
