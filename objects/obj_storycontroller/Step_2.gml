@@ -33,13 +33,13 @@ if (_reached != "") {
     }
     if (keyboard_check_pressed(vk_enter)) _picked = option_highlight;
     if (_picked < 0) {
-        if (keyboard_check_pressed(vk_down)) option_highlight = (option_highlight + 1) mod _count;
-        if (keyboard_check_pressed(vk_up)) option_highlight = (option_highlight - 1 + _count) mod _count;
+        if (keyboard_check_pressed(vk_down) || keyboard_check_pressed(ord("S"))) option_highlight = (option_highlight + 1) mod _count;
+        if (keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W"))) option_highlight = (option_highlight - 1 + _count) mod _count;
         exit;
     }
     select_option(_picked);
 } else if (instance_exists(bubble)) {
-    if (mouse_check_button_pressed(mb_left)) bubble.confirm();
+    if (mouse_check_button_pressed(mb_left) || keyboard_check_pressed(vk_enter)) bubble.confirm();
     if (bubble.state != "completed") exit;
 
     instance_destroy(bubble);

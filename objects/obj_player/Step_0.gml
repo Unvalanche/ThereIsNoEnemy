@@ -12,27 +12,20 @@ hori_speed = 0;
 
 
 var _input_vector = 0;
-if (_input_enabled && keyboard_check(ord("A")) && keyboard_check(vk_shift))
+var _speed = keyboard_check(vk_shift) ? running_speed : walk_speed;
+if (_input_enabled && (keyboard_check(ord("A")) || keyboard_check(vk_left)))
 {
-	_input_vector = -running_speed;
-} 
-else if (_input_enabled && keyboard_check(ord("A")))
-{
-	_input_vector = -walk_speed;
+	_input_vector = -_speed;
 }
 
-if (_input_enabled && keyboard_check(ord("D")) && keyboard_check(vk_shift))
+if (_input_enabled && (keyboard_check(ord("D")) || keyboard_check(vk_right)))
 {
-	_input_vector = running_speed;
-}
-else if (_input_enabled && keyboard_check(ord("D")))
-{
-	_input_vector = walk_speed;
+	_input_vector = _speed;
 }
 
 var _move_dir = sign(_input_vector);
 
-if (_input_enabled && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W"))))
+if (_input_enabled && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W")) || keyboard_check_pressed(vk_up)))
 {
 	jump_buffer_timer = jump_buffer_frame;
 	
@@ -64,20 +57,20 @@ switch (state)
 		}
 
 
-		if (_input_enabled && keyboard_check_pressed(ord("F")))
+		var _probe_dist = 10;
+		var _probe_x1 = x;
+		var _probe_x2 = x + (facing * _probe_dist);
+
+		var _left   = min(_probe_x1, _probe_x2);
+		var _right  = max(_probe_x1, _probe_x2);
+		var _top    = bbox_top + 4;
+		var _bottom = bbox_bottom - 4;
+
+		var _corpse = collision_rectangle(_left, _top, _right, _bottom, obj_deadman_interactable, false, true);
+		var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable, false, true);
+
+		if (_input_enabled && keyboard_check_pressed(ord("J")))
 		{
-			var _probe_dist = 10;
-			var _probe_x1 = x;
-			var _probe_x2 = x + (facing * _probe_dist);
-			
-			var _left   = min(_probe_x1, _probe_x2);
-			var _right  = max(_probe_x1, _probe_x2);
-			var _top    = bbox_top + 4;
-			var _bottom = bbox_bottom - 4;
-			
-			var _corpse = collision_rectangle(_left, _top, _right, _bottom, obj_deadman_interactable, false, true);
-			var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable, false, true);
-			
 			if (_corpse != noone)
 			{
 				state = "dragging";
@@ -94,7 +87,7 @@ switch (state)
 
 	case "dragging":
 
-		if (!keyboard_check(ord("F")) || !instance_exists(dragging_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
+		if (!keyboard_check(ord("J")) || !instance_exists(dragging_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
 		{
 			state = "idle";
 			dragging_target = noone;
@@ -108,7 +101,7 @@ switch (state)
 
 	case "pushing":
 	
-		if (!keyboard_check(ord("F")) || !instance_exists(pushing_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
+		if (!keyboard_check(ord("J")) || !instance_exists(pushing_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
 		{
 			state = "idle";
 			pushing_target = noone;
