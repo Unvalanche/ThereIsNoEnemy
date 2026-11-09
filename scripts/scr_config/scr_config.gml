@@ -21,6 +21,9 @@ global.cfg = {
 	dialogue_option_padding: 12,
 	// 2 matches the bubble text in BlockOut (640 camera in a 1280 viewport)
 	dialogue_option_text_scale: 2,
+	// key hints, bottom-right; margin in GUI pixels
+	key_hint_margin: 16,
+	key_hint_text_scale: 2,
 
 	// bomb
 	bomb_fall_speed: 36,   // pixels per frame

@@ -69,6 +69,8 @@ switch (state)
 		var _corpse = collision_rectangle(_left, _top, _right, _bottom, obj_deadman_interactable, false, true);
 		var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable, false, true);
 
+		if (_input_enabled && (_corpse != noone || _box != noone)) key_hint_show(KeyHint.push_pull);
+
 		if (_input_enabled && keyboard_check_pressed(ord("J")))
 		{
 			if (_corpse != noone)
@@ -93,6 +95,7 @@ switch (state)
 			dragging_target = noone;
 			break;
 		}
+		key_hint_show(KeyHint.push_pull);
 
 		hori_speed = _move_dir * (walk_speed * 0.5);
 		image_xscale = facing;
@@ -107,6 +110,7 @@ switch (state)
 			pushing_target = noone;
 			break;
 		}
+		key_hint_show(KeyHint.push_pull);
 
 		hori_speed = _move_dir * (walk_speed * 0.5);
 		image_xscale = facing;

@@ -19,11 +19,14 @@ if (_reached != "") {
 } else if (instance_exists(bubble) && ChatterboxGetOptionCount(vm) > 0) {
     // The question stays open; skipping its typing never answers it.
     if (bubble.state != "waiting") {
+        if (bubble.state == "revealing") key_hint_show(KeyHint.skip);
         if (mouse_check_button_pressed(mb_left) || keyboard_check_pressed(vk_enter)) bubble.confirm();
         exit;
     }
     // Options appear one frame after the question is complete, before any answer counts.
     if (!layer_get_visible(options_layer)) { show_options(); exit; }
+    key_hint_show(KeyHint.switch_option);
+    key_hint_show(KeyHint.confirm);
 
     var _count = ChatterboxGetOptionCount(vm);
     var _picked = -1;
@@ -39,6 +42,7 @@ if (_reached != "") {
     }
     select_option(_picked);
 } else if (instance_exists(bubble)) {
+    if (bubble.state == "revealing" || bubble.state == "waiting") key_hint_show(KeyHint.skip);
     if (mouse_check_button_pressed(mb_left) || keyboard_check_pressed(vk_enter)) bubble.confirm();
     if (bubble.state != "completed") exit;
 
