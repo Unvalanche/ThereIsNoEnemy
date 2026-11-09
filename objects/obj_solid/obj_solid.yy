@@ -31,6 +31,9 @@
     "name":"spr_solid",
     "path":"sprites/spr_solid/spr_solid.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_solid",
+    "path":"sprites/spr_solid/spr_solid.yy",
+  },
   "visible":true,
 }
