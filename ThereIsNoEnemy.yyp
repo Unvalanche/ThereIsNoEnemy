@@ -400,8 +400,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"BlockOut","path":"rooms/BlockOut/BlockOut.yy",},},
     {"roomId":{"name":"rm_hospital_demo","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},},
     {"roomId":{"name":"rm_branch_demo","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},},

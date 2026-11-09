@@ -23,7 +23,7 @@
   ],
   "name":"spr_deadman_interactable",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"ThereIsNoEnemy",
     "path":"ThereIsNoEnemy.yyp",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":32,
-    "yorigin":16,
+    "yorigin":24,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

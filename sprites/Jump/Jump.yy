@@ -27,7 +27,7 @@
   ],
   "name":"Jump",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Animation",
     "path":"folders/Animation.yy",
@@ -92,7 +92,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":32,
-    "yorigin":32,
+    "yorigin":56,
   },
   "swatchColours":null,
   "swfPrecision":0.5,
