@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_player",
-    "path":"sprites/spr_player/spr_player.yy",
+    "name":"spr_doctor",
+    "path":"sprites/spr_doctor/spr_doctor.yy",
   },
   "spriteMaskId":null,
   "visible":true,
