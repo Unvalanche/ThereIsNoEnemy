@@ -46,11 +46,22 @@ switch (state)
 			facing = sign(_input_vector);
 			image_xscale = facing;
 		}
-
+		
+		 if (hori_speed == 0)
+        {
+            sprite_index = Idle;
+            image_index = 0;
+        }
+        else
+        {
+            sprite_index = Run;
+            image_speed = 0.5;
+        }
 	
 		if (jump_buffer_timer > 0 && coyote_timer > 0)
 		{
 				vert_speed = -jump_power;
+				state = "jumping";
 				jump_buffer_timer = 0;
 				coyote_timer = 0;
 			
@@ -85,6 +96,24 @@ switch (state)
 			}
 		}
 		break;
+			
+	case "jumping":
+		
+		sprite_index = Jump;
+        image_speed = 0.5;
+
+        hori_speed = _input_vector;
+        if (_input_vector != 0)
+        {
+            facing = sign(_input_vector);
+            image_xscale = facing;
+        }
+
+        if (grounded)
+        {
+            state = "idle";
+        }
+        break;
 
 
 	case "dragging":
@@ -99,6 +128,16 @@ switch (state)
 
 		hori_speed = _move_dir * (walk_speed * 0.5);
 		image_xscale = facing;
+		if (hori_speed != 0)
+        {
+            sprite_index = Pull;
+            image_speed = 0.5;
+        }
+        else
+        {
+            sprite_index = Pull;
+            image_speed = 0;
+        }
 		break;
 
 
@@ -114,6 +153,16 @@ switch (state)
 
 		hori_speed = _move_dir * (walk_speed * 0.5);
 		image_xscale = facing;
+		 if (hori_speed != 0)
+        {
+            sprite_index = Push;
+            image_speed = 0.5;
+        }
+        else
+        {
+            sprite_index = Push;
+            image_speed = 0;
+        }
 		break;
 
 
@@ -152,7 +201,7 @@ if (_held_obj != noone)
 
 		var _saved_obj_y = _held_obj.y;
 		_held_obj.y -= 100000;
-		var _player_blocked = place_meeting(x + _step, y, obj_solid);
+		var _player_blocked = place_meeting(x + _step, y-2, obj_solid);
 		_held_obj.y = _saved_obj_y;
 
 
@@ -181,15 +230,28 @@ if (_held_obj != noone)
 else
 {
 
-	if (place_meeting(x + hori_speed, y, obj_solid))
+	if (place_meeting(x + hori_speed, y-2, obj_solid))
 	{
-		while (!place_meeting(x + sign(hori_speed), y, obj_solid))
+		while (!place_meeting(x + sign(hori_speed), y-2, obj_solid))
 		{
 			x += sign(hori_speed);
 		}
 		hori_speed = 0;
 	}
 	x += hori_speed;
+	 if (state != "jumping")
+    {
+        if (hori_speed == 0)
+        {
+            sprite_index = Idle;
+            image_index = 0;
+        }
+        else
+        {
+            sprite_index = Run;
+            image_speed = 0.5;
+        }
+    }
 }
 
 
