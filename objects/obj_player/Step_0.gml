@@ -1,5 +1,5 @@
 
-if (keyboard_check_pressed(vk_f2))
+if (input_pressed(global.keybinds.toggle_debug_log))
 {
 	show_debug_log(!is_debug_overlay_open());
 }
@@ -12,20 +12,20 @@ hori_speed = 0;
 
 
 var _input_vector = 0;
-var _speed = keyboard_check(vk_shift) ? running_speed : walk_speed;
-if (_input_enabled && (keyboard_check(ord("A")) || keyboard_check(vk_left)))
+var _speed = input_held(global.keybinds.run) ? running_speed : walk_speed;
+if (_input_enabled && input_held(global.keybinds.move_left))
 {
 	_input_vector = -_speed;
 }
 
-if (_input_enabled && (keyboard_check(ord("D")) || keyboard_check(vk_right)))
+if (_input_enabled && input_held(global.keybinds.move_right))
 {
 	_input_vector = _speed;
 }
 
 var _move_dir = sign(_input_vector);
 
-if (_input_enabled && (keyboard_check_pressed(vk_space) || keyboard_check_pressed(ord("W")) || keyboard_check_pressed(vk_up)))
+if (_input_enabled && input_pressed(global.keybinds.jump))
 {
 	jump_buffer_timer = jump_buffer_frame;
 	
@@ -71,7 +71,7 @@ switch (state)
 
 		if (_input_enabled && (_corpse != noone || _box != noone)) key_hint_show(KeyHint.push_pull);
 
-		if (_input_enabled && keyboard_check_pressed(ord("J")))
+		if (_input_enabled && input_pressed(global.keybinds.grab))
 		{
 			if (_corpse != noone)
 			{
@@ -89,7 +89,7 @@ switch (state)
 
 	case "dragging":
 
-		if (!keyboard_check(ord("J")) || !instance_exists(dragging_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
+		if (!input_held(global.keybinds.grab) || !instance_exists(dragging_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
 		{
 			state = "idle";
 			dragging_target = noone;
@@ -104,7 +104,7 @@ switch (state)
 
 	case "pushing":
 	
-		if (!keyboard_check(ord("J")) || !instance_exists(pushing_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
+		if (!input_held(global.keybinds.grab) || !instance_exists(pushing_target) || abs(knockback_hori_speed) > 0.5 || vert_speed < 0)
 		{
 			state = "idle";
 			pushing_target = noone;

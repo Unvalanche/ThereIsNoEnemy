@@ -20,7 +20,7 @@ if (_reached != "") {
     // The question stays open; skipping its typing never answers it.
     if (bubble.state != "waiting") {
         if (bubble.state == "revealing") key_hint_show(KeyHint.skip);
-        if (mouse_check_button_pressed(mb_left) || keyboard_check_pressed(vk_enter)) bubble.confirm();
+        if (input_pressed(global.keybinds.advance)) bubble.confirm();
         exit;
     }
     // Options appear one frame after the question is complete, before any answer counts.
@@ -30,20 +30,20 @@ if (_reached != "") {
 
     var _count = ChatterboxGetOptionCount(vm);
     var _picked = -1;
+    var _select_binds = [global.keybinds.select_option_1, global.keybinds.select_option_2, global.keybinds.select_option_3];
     for (var _i = 0; _i < _count; _i++) {
-        var _key = ord(string(_i + 1));
-        if (keyboard_check_pressed(_key)) { _picked = _i; break; }
+        if (input_pressed(_select_binds[_i])) { _picked = _i; break; }
     }
-    if (keyboard_check_pressed(vk_enter)) _picked = option_highlight;
+    if (input_pressed(global.keybinds.confirm_option)) _picked = option_highlight;
     if (_picked < 0) {
-        if (keyboard_check_pressed(vk_down) || keyboard_check_pressed(ord("S"))) option_highlight = (option_highlight + 1) mod _count;
-        if (keyboard_check_pressed(vk_up) || keyboard_check_pressed(ord("W"))) option_highlight = (option_highlight - 1 + _count) mod _count;
+        if (input_pressed(global.keybinds.option_down)) option_highlight = (option_highlight + 1) mod _count;
+        if (input_pressed(global.keybinds.option_up)) option_highlight = (option_highlight - 1 + _count) mod _count;
         exit;
     }
     select_option(_picked);
 } else if (instance_exists(bubble)) {
     if (bubble.state == "revealing" || bubble.state == "waiting") key_hint_show(KeyHint.skip);
-    if (mouse_check_button_pressed(mb_left) || keyboard_check_pressed(vk_enter)) bubble.confirm();
+    if (input_pressed(global.keybinds.advance)) bubble.confirm();
     if (bubble.state != "completed") exit;
 
     instance_destroy(bubble);

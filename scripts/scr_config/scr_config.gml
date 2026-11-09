@@ -7,20 +7,26 @@ global.cfg = {
 	player_vert_speed : 0,
 	player_jump_buffer_frame : 6,
 	player_coyote_frame : 6,
+	
 	// death fade, in seconds
 	respawn_fade_out : 0.4,
 	respawn_black_hold : 0.3,
 	respawn_fade_in : 0.4,
+	
 	// elevator fade, in seconds
 	elevator_fade_out : 0.4,
 	elevator_black_hold : 0.3,
 	elevator_fade_in : 0.4,
+	
 	// speech
 	speech_hold_seconds: 3,
+	
 	// dialogue option box; padding in GUI pixels, not scaled
 	dialogue_option_padding: 12,
+	
 	// 2 matches the bubble text in BlockOut (640 camera in a 1280 viewport)
 	dialogue_option_text_scale: 2,
+	
 	// key hints, bottom-right; margin in GUI pixels
 	key_hint_margin: 16,
 	key_hint_text_scale: 2,

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_keybinds",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_keybinds",
+  "parent":{
+    "name":"Configs",
+    "path":"folders/Scripts/Configs.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
