@@ -170,6 +170,8 @@ switch (state)
 	case "control_locked":
 	case "dying":
 		// No movement, jump or grab; gravity and knockback below still apply.
+		sprite_index = Idle;
+		image_index = 0;
 		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
 		{
 			vert_speed = 0;

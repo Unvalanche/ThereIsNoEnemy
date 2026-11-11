@@ -118,7 +118,7 @@
           2,590,591,-186,-2147483648,2,621,622,-186,-2147483648,2,652,653,-595,-2147483648,-25,0,-163,-2147483648,
           -25,0,-163,-2147483648,-25,0,-163,-2147483648,-25,0,-163,-2147483648,-25,0,-163,-2147483648,-25,0,-163,
           -2147483648,-25,0,-164,-2147483648,-24,0,-168,-2147483648,-20,0,-1633,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"TileSet1","path":"tilesets/TileSet1/TileSet1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"TileSet1","path":"tilesets/TileSet1/TileSet1.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Objects_Interactable","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Objects_Interactable","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":188,"TileCompressedData":[
           -94,0,-94,-2147483648,-94,0,-94,-2147483648,-94,0,-94,-2147483648,-94,0,-94,-2147483648,-94,0,-94,-2147483648,
           -94,0,-94,-2147483648,-94,0,-94,-2147483648,-94,0,-94,-2147483648,-94,0,-94,-2147483648,-94,0,-94,-2147483648,
