@@ -87,6 +87,7 @@ respawn_at_checkpoint = function() {
     knockback_hori_speed = 0;
     dragging_target = noone;
     pushing_target = noone;
+    instance_activate_object(obj_deadman_interactable);
     with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_tripwire) { armed = true; visible = true; }
