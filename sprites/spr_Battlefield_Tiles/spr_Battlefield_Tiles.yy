@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_Battlefield_Tiles",
   "bboxMode":0,
-  "bbox_bottom":408,
+  "bbox_bottom":466,
   "bbox_left":16,
   "bbox_right":491,
   "bbox_top":16,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"123b77c0-e0ad-4709-a298-9905bd1c5c5a","name":"123b77c0-e0ad-4709-a298-9905bd1c5c5a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"31eb30fb-2ea4-47e8-abb5-c9c21d8dfc04","name":"31eb30fb-2ea4-47e8-abb5-c9c21d8dfc04","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":500,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"ec9e1409-4bf6-4d4e-ba9d-d60250042f02","blendMode":0,"displayName":"default","isLocked":false,"name":"ec9e1409-4bf6-4d4e-ba9d-d60250042f02","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"c15c90cf-d19a-4864-80ea-05b3abf48d05","blendMode":0,"displayName":"default","isLocked":false,"name":"c15c90cf-d19a-4864-80ea-05b3abf48d05","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_Battlefield_Tiles",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"123b77c0-e0ad-4709-a298-9905bd1c5c5a","path":"sprites/spr_Battlefield_Tiles/spr_Battlefield_Tiles.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"794410c9-cce3-44cd-801d-0e49a5675488","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"31eb30fb-2ea4-47e8-abb5-c9c21d8dfc04","path":"sprites/spr_Battlefield_Tiles/spr_Battlefield_Tiles.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"95336e91-5390-4442-a676-ea6ff764c649","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
