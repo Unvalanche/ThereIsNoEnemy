@@ -156,12 +156,12 @@ switch (state)
 		image_xscale = facing;
 		 if (hori_speed != 0)
         {
-            sprite_index = Push;
+            sprite_index = Pull;
             image_speed = 0.5;
         }
         else
         {
-            sprite_index = Push;
+            sprite_index = Pull;
             image_speed = 0;
         }
 		break;
@@ -213,7 +213,7 @@ if (_held_obj != noone)
 		var _obj_blocked = false;
 		with (_held_obj)
 		{
-			_obj_blocked = place_meeting(x + _step, round(y) - 1, obj_solid);
+			_obj_blocked = place_meeting(x + _step, round(y) - 2, obj_solid);
 		}
 		y = _saved_player_y;
 
