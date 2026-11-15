@@ -65,6 +65,8 @@ switch (state)
 				image_index = 0;
 				jump_buffer_timer = 0;
 				coyote_timer = 0;
+				grounded = false;
+				show_debug_message("in sky")
 			
 		}
 
@@ -233,9 +235,9 @@ if (_held_obj != noone)
 else
 {
 
-	if (place_meeting(x + hori_speed, y-4, obj_solid))
+	if (place_meeting(x + hori_speed, y, obj_solid))
 	{
-		while (!place_meeting(x + sign(hori_speed), y-4, obj_solid))
+		while (!place_meeting(x + sign(hori_speed), y, obj_solid))
 		{
 			x += sign(hori_speed);
 		}
@@ -248,7 +250,6 @@ else
 
 if (_held_obj != noone) _held_obj.y -= 100000;
 
-grounded = false;
 
 if (place_meeting(x, y + vert_speed, obj_solid))
 {
@@ -259,7 +260,7 @@ if (place_meeting(x, y + vert_speed, obj_solid))
 	if (vert_speed>0)
 	{
 		var _foot = collision_rectangle(bbox_left+1, bbox_top, bbox_right-1, bbox_bottom+1, obj_solid, false, true)
-		if (_foot != noone) {grounded = true}
+		if (_foot != noone) {grounded = true; show_debug_message("touch ground")}
 	}
 	vert_speed = 0;
 }
