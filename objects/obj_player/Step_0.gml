@@ -60,6 +60,7 @@ switch (state)
 	
 		if (jump_buffer_timer > 0 && coyote_timer > 0)
 		{
+			
 				vert_speed = -jump_power;
 				state = "jumping";
 				image_index = 0;
@@ -257,16 +258,16 @@ if (place_meeting(x, y + vert_speed, obj_solid))
 	{
 		y += sign(vert_speed);
 	}
-	if (vert_speed>0)
-	{
-		var _foot = collision_rectangle(bbox_left+1, bbox_top, bbox_right-1, bbox_bottom+1, obj_solid, false, true)
-		if (_foot != noone) {grounded = true; show_debug_message("touch ground")}
-	}
 	vert_speed = 0;
+	
 }
+
 y += vert_speed;
 
 if (_held_obj != noone) _held_obj.y += 100000;
+
+var _foot = collision_rectangle(bbox_left+1, bbox_top, bbox_right-1, bbox_bottom+1, obj_solid, false, true)
+if (_foot != noone && vert_speed>=0 ){grounded = true} else{ grounded = false }
 
 if (grounded)
 {
@@ -299,7 +300,7 @@ if (_checkpoint != noone && !_checkpoint.activated) {
     _checkpoint.activated = true;
     // The player's origin is at its feet, so respawn at the checkpoint's bottom-center.
     checkpoint_x = (_checkpoint.bbox_left + _checkpoint.bbox_right + 1) / 2;
-    checkpoint_y = _checkpoint.bbox_bottom + 1;
+    checkpoint_y = _checkpoint.bbox_bottom - 1;
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
