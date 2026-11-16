@@ -1,12 +1,12 @@
 {
   "$GMObject":"",
-  "%Name":"obj_box_interactable",
+  "%Name":"obj_dyingman_interactable",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_box_interactable",
+  "name":"obj_dyingman_interactable",
   "overriddenProperties":[],
   "parent":{
     "name":"ThereIsNoEnemy",
@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_box_interactable",
-    "path":"sprites/spr_box_interactable/spr_box_interactable.yy",
+    "name":"spr_dyingman_interactable",
+    "path":"sprites/spr_dyingman_interactable/spr_dyingman_interactable.yy",
   },
   "spriteMaskId":null,
   "visible":true,

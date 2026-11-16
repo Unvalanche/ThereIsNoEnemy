@@ -1,19 +1,71 @@
 title: Opening
 ---
 Where is everyone?
+Where am I?
 <<stop>>
 ===
 
-title: Bombs
+title: GunFireZone
 ---
 [shake]Take Cover!![/shake]
 <<stop>>
 ===
 
-title: Dialogue
+title: Tutorial_Sprint
 ---
-I can hear the [shake]rumble[/shake].
-Keep going.
+Sprint - Press Left Shift
+<<stop>>
+===
+
+title: GunFireZone_Stop
+---
+The gunfire has stopped.
+<<stop>>
+===
+
+title: Pond
+---
+It smells sickening...
+<<stop>>
+===
+
+title: Deadman_Cliff
+---
+I can hear faint breathing.
+Maybe I can save him?
+<<stop>>
+===
+
+title: Panic_01
+---
+[shake]It wasn't...[shake]
+<<stop>>
+===
+
+title: Panic_02
+---
+[shake]It wasn't my fault...[shake]
+<<stop>>
+===
+
+title: Panic_03
+---
+[shake]It couldn't have been...[shake]
+<<stop>>
+===
+
+title: Panic_04
+---
+[shake]I'm fine...[shake]
+[shake]It's gonna be okay...[shake]
+<<stop>>
+===
+
+title: Dyingman_Hole
+---
+A dying allied soldier: Please! Help me!
+A dying allied soldier: I just wanna go home!
+A dying allied soldier: I wanna see my family again...
 <<stop>>
 ===
 

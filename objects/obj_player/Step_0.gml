@@ -79,7 +79,7 @@ switch (state)
 		var _bottom = bbox_bottom - 4;
 
 		var _corpse = collision_rectangle(_left, _top, _right, _bottom, obj_deadman_interactable, false, true);
-		var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable, false, true);
+		var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable_small, false, true);
 
 		if (_input_enabled && (_corpse != noone || _box != noone)) key_hint_show(KeyHint.push_pull);
 

@@ -89,7 +89,7 @@ respawn_at_checkpoint = function() {
     pushing_target = noone;
     instance_activate_object(obj_deadman_interactable);
     with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
-    with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
+    with (obj_box_interactable_small) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_tripwire) { armed = true; visible = true; }
 };
 // A story control lock taken during the fade is kept.
