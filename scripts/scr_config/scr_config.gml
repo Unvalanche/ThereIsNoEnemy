@@ -36,7 +36,6 @@ global.cfg = {
 	bomb_explosion_diameter: 160,
 	bomb_explosion_seconds: 0.3,
 	bomb_explosion_grow_seconds: 0.1,
-	tripwire_blast_radius: 48,
 	
 	// gunfire_zone
 	gunfire_zone_offset: 10,
