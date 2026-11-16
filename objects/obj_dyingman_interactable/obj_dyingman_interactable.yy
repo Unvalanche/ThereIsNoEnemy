@@ -1,10 +1,7 @@
 {
   "$GMObject":"",
   "%Name":"obj_dyingman_interactable",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"obj_dyingman_interactable",
   "overriddenProperties":[],
@@ -13,8 +10,8 @@
     "path":"ThereIsNoEnemy.yyp",
   },
   "parentObjectId":{
-    "name":"obj_solid",
-    "path":"objects/obj_solid/obj_solid.yy",
+    "name":"obj_deadman_interactable",
+    "path":"objects/obj_deadman_interactable/obj_deadman_interactable.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

@@ -2,7 +2,7 @@ if (!armed) exit;
 
 if (place_meeting(x, y, obj_player)
     || place_meeting(x, y, obj_deadman_interactable)
-    || place_meeting(x, y, obj_box_interactable_small))
+    || place_meeting(x, y, obj_box_interactable))
 {
     // Disarm first so a lethal blast's respawn re-arms this tripwire too.
     armed = false;

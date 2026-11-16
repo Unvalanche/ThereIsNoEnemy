@@ -70,6 +70,7 @@
     {"id":{"name":"scribble_fallback_font","path":"fonts/scribble_fallback_font/scribble_fallback_font.yy",},},
     {"id":{"name":"obj_box_interactable_big","path":"objects/obj_box_interactable_big/obj_box_interactable_big.yy",},},
     {"id":{"name":"obj_box_interactable_small","path":"objects/obj_box_interactable_small/obj_box_interactable_small.yy",},},
+    {"id":{"name":"obj_box_interactable","path":"objects/obj_box_interactable/obj_box_interactable.yy",},},
     {"id":{"name":"obj_camera01","path":"objects/obj_camera01/obj_camera01.yy",},},
     {"id":{"name":"obj_checkpoint","path":"objects/obj_checkpoint/obj_checkpoint.yy",},},
     {"id":{"name":"obj_collision","path":"objects/obj_collision/obj_collision.yy",},},
