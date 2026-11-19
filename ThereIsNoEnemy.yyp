@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Animation","folderPath":"folders/Animation.yy","name":"Animation","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"autotesting","folderPath":"folders/autotesting.yy","name":"autotesting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Extensions","folderPath":"folders/Extensions.yy","name":"Extensions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Chatterbox","folderPath":"folders/Extensions/Chatterbox.yy","name":"Chatterbox","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"(System) (Don't look in here)","folderPath":"folders/Extensions/Chatterbox/(System) (Don't look in here).yy","name":"(System) (Don't look in here)","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -81,6 +82,7 @@
     {"id":{"name":"obj_dyingman_interactable","path":"objects/obj_dyingman_interactable/obj_dyingman_interactable.yy",},},
     {"id":{"name":"obj_elevator","path":"objects/obj_elevator/obj_elevator.yy",},},
     {"id":{"name":"obj_flag","path":"objects/obj_flag/obj_flag.yy",},},
+    {"id":{"name":"obj_flashback_point","path":"objects/obj_flashback_point/obj_flashback_point.yy",},},
     {"id":{"name":"obj_gunfire_zone","path":"objects/obj_gunfire_zone/obj_gunfire_zone.yy",},},
     {"id":{"name":"obj_key_hints","path":"objects/obj_key_hints/obj_key_hints.yy",},},
     {"id":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},},
