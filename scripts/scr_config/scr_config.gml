@@ -21,6 +21,8 @@ global.cfg = {
 	// flashback: the Street side sits this many pixels below the Battlefield side in the same Room
 	flashback_offset_y : 2048,
 	flashback_flash_seconds : 0.25,
+	// debug overlay (F1): opacity of the other side drawn over this one
+	flashback_overlay_alpha : 0.5,
 
 	// speech
 	speech_hold_seconds: 3,

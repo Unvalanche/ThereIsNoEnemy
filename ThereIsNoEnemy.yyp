@@ -97,6 +97,7 @@
     {"id":{"name":"obj_tripwire","path":"objects/obj_tripwire/obj_tripwire.yy",},},
     {"id":{"name":"obj_water","path":"objects/obj_water/obj_water.yy",},},
     {"id":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
+    {"id":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
     {"id":{"name":"BlockOut","path":"rooms/BlockOut/BlockOut.yy",},},
     {"id":{"name":"NarrativeDemo_next","path":"rooms/NarrativeDemo_next/NarrativeDemo_next.yy",},},
     {"id":{"name":"NarrativeDemo","path":"rooms/NarrativeDemo/NarrativeDemo.yy",},},
@@ -418,6 +419,7 @@
     {"roomId":{"name":"NarrativeDemo_next","path":"rooms/NarrativeDemo_next/NarrativeDemo_next.yy",},},
     {"roomId":{"name":"rm_bomb_demo","path":"rooms/rm_bomb_demo/rm_bomb_demo.yy",},},
     {"roomId":{"name":"rm_test_tripwire","path":"rooms/rm_test_tripwire/rm_test_tripwire.yy",},},
+    {"roomId":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
