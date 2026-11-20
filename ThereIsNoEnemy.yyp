@@ -410,6 +410,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
     {"roomId":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
     {"roomId":{"name":"rm_hospital_demo","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
@@ -419,7 +420,6 @@
     {"roomId":{"name":"NarrativeDemo_next","path":"rooms/NarrativeDemo_next/NarrativeDemo_next.yy",},},
     {"roomId":{"name":"rm_bomb_demo","path":"rooms/rm_bomb_demo/rm_bomb_demo.yy",},},
     {"roomId":{"name":"rm_test_tripwire","path":"rooms/rm_test_tripwire/rm_test_tripwire.yy",},},
-    {"roomId":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
