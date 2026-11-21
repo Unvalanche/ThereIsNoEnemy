@@ -18,6 +18,7 @@ global.keybinds = {
 
     // debug only
     toggle_debug_log: { keys: [vk_f2] },
+    toggle_flashback_overlay: { keys: [vk_f1] },  // shows the other flashback side over this one
 };
 
 function input_pressed(_bind) {

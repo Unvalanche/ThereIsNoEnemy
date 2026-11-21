@@ -63,9 +63,9 @@ title: Panic_04
 
 title: Dyingman_Hole
 ---
-A dying allied soldier: Please! Help me!
-A dying allied soldier: I just wanna go home!
-A dying allied soldier: I wanna see my family again...
+dying_allied_soldier: Please! Help me!
+dying_allied_soldier: I just wanna go home!
+dying_allied_soldier: I wanna see my family again...
 <<stop>>
 ===
 

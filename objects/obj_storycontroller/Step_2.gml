@@ -61,6 +61,8 @@ if (!instance_exists(bubble) && ChatterboxGetContentCount(vm) > 0) {
     if (_speaker != "") {
         _actor = noone;
         with (obj_npc) if (speaker == _speaker) _actor = id;
+        with (obj_box_interactable) if (speaker == _speaker) _actor = id;
+        with (obj_deadman_interactable) if (speaker == _speaker) _actor = id;
         // A bubble without an actor cancels itself and would stall the dialogue.
         if (_actor == noone) {
             show_debug_message("Story: no obj_npc with speaker \"" + _speaker + "\"; using player");

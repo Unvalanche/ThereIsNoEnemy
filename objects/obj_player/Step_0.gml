@@ -69,17 +69,8 @@ switch (state)
 		}
 
 
-		var _probe_dist = 10;
-		var _probe_x1 = x;
-		var _probe_x2 = x + (facing * _probe_dist);
-
-		var _left   = min(_probe_x1, _probe_x2);
-		var _right  = max(_probe_x1, _probe_x2);
-		var _top    = bbox_top + 4;
-		var _bottom = bbox_bottom - 4;
-
-		var _corpse = collision_rectangle(_left, _top, _right, _bottom, obj_deadman_interactable, false, true);
-		var _box    = collision_rectangle(_left, _top, _right, _bottom, obj_box_interactable, false, true);
+		var _corpse = grab_probe(obj_deadman_interactable);
+		var _box    = grab_probe(obj_box_interactable);
 
 		if (_input_enabled && (_corpse != noone || _box != noone)) key_hint_show(KeyHint.push_pull);
 
@@ -195,6 +186,8 @@ if (_held_obj != noone)
 {
 	var _move_sign = sign(hori_speed);
 	var _total_dist = abs(hori_speed);
+	// The pair on the other side copies each step unless its own wall stops it; the two may drift apart.
+	var _pair = flashback_pair(_held_obj);
 	
 	while (_total_dist > 0 && _move_sign != 0)
 	{
@@ -222,6 +215,7 @@ if (_held_obj != noone)
 		{
 			x += _step;
 			_held_obj.x += _step;
+			with (_pair) if (!place_meeting(x + _step, round(y) - 2, obj_solid)) x += _step;
 		}
 		else
 		{
@@ -287,6 +281,19 @@ if (_elevator != noone && _elevator.armed) {
 
 // A dying player falling through the level must not finish it, take checkpoints or die again.
 if (state == "dying") exit;
+
+// A flashback point works once; while locked it is neither triggered nor used up.
+var _flashback_point = instance_place(x, y, obj_flashback_point);
+if (_flashback_point != noone && _flashback_point != flashback_point_inside
+    && !_flashback_point.used && state != "control_locked")
+{
+    _flashback_point.used = true;
+    _flashback_point.flash = 1;
+    flashback();
+    // Arriving inside another point must not bounce the player straight back.
+    _flashback_point = instance_place(x, y, obj_flashback_point);
+}
+flashback_point_inside = _flashback_point;
 
 if (place_meeting(x, y, obj_flag))
 {

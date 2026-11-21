@@ -91,7 +91,36 @@ respawn_at_checkpoint = function() {
     with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_tripwire) { armed = true; visible = true; }
+    with (obj_flashback_point) used = false;
 };
+
+// The strip in front of the player where a grab can start; _target is an object or an instance.
+grab_probe = function(_target) {
+    var _probe_x2 = x + facing * 10;
+    return collision_rectangle(min(x, _probe_x2), bbox_top + 4, max(x, _probe_x2), bbox_bottom - 4, _target, false, true);
+};
+// A pushable's pair counts only when both name each other in `linked` (checked at Room Start).
+flashback_pair = function(_inst) {
+    var _pair = _inst.linked;
+    return instance_exists(_pair) && _pair.linked == _inst.id ? _pair : noone;
+};
+// Same spot on the other side; a held object hands the grab to its pair if the pair is within reach.
+flashback = function() {
+    var _offset = global.cfg.flashback_offset_y;
+    y += y < _offset ? _offset : -_offset;
+    var _held = state == "dragging" ? dragging_target : (state == "pushing" ? pushing_target : noone);
+    if (!instance_exists(_held)) return;
+    var _pair = flashback_pair(_held);
+    if (_pair == noone || grab_probe(_pair) == noone) {
+        state = "idle";
+        dragging_target = noone;
+        pushing_target = noone;
+    }
+    else if (state == "dragging") dragging_target = _pair;
+    else pushing_target = _pair;
+};
+// The flashback point the player stood in last frame; only entering one triggers it.
+flashback_point_inside = noone;
 // A story control lock taken during the fade is kept.
 respawn_finish = function() {
     if (state == "dying") state = "idle";

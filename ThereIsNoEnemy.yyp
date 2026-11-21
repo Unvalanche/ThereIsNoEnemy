@@ -11,6 +11,7 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Animation","folderPath":"folders/Animation.yy","name":"Animation","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"autotesting","folderPath":"folders/autotesting.yy","name":"autotesting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Extensions","folderPath":"folders/Extensions.yy","name":"Extensions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Chatterbox","folderPath":"folders/Extensions/Chatterbox.yy","name":"Chatterbox","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"(System) (Don't look in here)","folderPath":"folders/Extensions/Chatterbox/(System) (Don't look in here).yy","name":"(System) (Don't look in here)","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -81,6 +82,7 @@
     {"id":{"name":"obj_dyingman_interactable","path":"objects/obj_dyingman_interactable/obj_dyingman_interactable.yy",},},
     {"id":{"name":"obj_elevator","path":"objects/obj_elevator/obj_elevator.yy",},},
     {"id":{"name":"obj_flag","path":"objects/obj_flag/obj_flag.yy",},},
+    {"id":{"name":"obj_flashback_point","path":"objects/obj_flashback_point/obj_flashback_point.yy",},},
     {"id":{"name":"obj_gunfire_zone","path":"objects/obj_gunfire_zone/obj_gunfire_zone.yy",},},
     {"id":{"name":"obj_key_hints","path":"objects/obj_key_hints/obj_key_hints.yy",},},
     {"id":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},},
@@ -95,6 +97,7 @@
     {"id":{"name":"obj_tripwire","path":"objects/obj_tripwire/obj_tripwire.yy",},},
     {"id":{"name":"obj_water","path":"objects/obj_water/obj_water.yy",},},
     {"id":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
+    {"id":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
     {"id":{"name":"BlockOut","path":"rooms/BlockOut/BlockOut.yy",},},
     {"id":{"name":"NarrativeDemo_next","path":"rooms/NarrativeDemo_next/NarrativeDemo_next.yy",},},
     {"id":{"name":"NarrativeDemo","path":"rooms/NarrativeDemo/NarrativeDemo.yy",},},
@@ -407,6 +410,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
     {"roomId":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
     {"roomId":{"name":"rm_hospital_demo","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
