@@ -37,6 +37,7 @@ else
 
 
 
+interaction_target = noone;
 switch (state)
 {
 	case "idle":
@@ -75,9 +76,11 @@ switch (state)
 
 		if (_input_enabled && (_corpse != noone || _box != noone)) key_hint_show(KeyHint.push_pull);
 		if (_input_enabled && _prop != noone) key_hint_show(KeyHint.inspect);
+		if (_input_enabled) interaction_target = _prop != noone ? _prop : (_corpse != noone ? _corpse : _box);
 
 		if (_input_enabled && input_pressed(global.keybinds.grab))
 		{
+			interaction_target = noone;  // grabbed this frame, so no outline
 			// Props never share a scene with corpses or boxes, so J has no conflict to resolve.
 			if (_prop != noone)
 			{

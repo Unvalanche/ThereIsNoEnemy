@@ -22,6 +22,7 @@ jump_buffer_frame = global.cfg.player_jump_buffer_frame;
 
 dragging_target = noone; 
 pushing_target = noone;
+interaction_target = noone;  // what J would act on this frame; the target draws its own outline
 inspecting_target = noone;  // read only while state == "inspecting"; obj_inspectable draws the close-up
 
 knockback = function(_horizontal_speed, _vertical_speed) {

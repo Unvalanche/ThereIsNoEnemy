@@ -275,6 +275,7 @@
     {"id":{"name":"IsChatterbox","path":"scripts/IsChatterbox/IsChatterbox.yy",},},
     {"id":{"name":"scr_chatterbox_commands","path":"scripts/scr_chatterbox_commands/scr_chatterbox_commands.yy",},},
     {"id":{"name":"scr_config","path":"scripts/scr_config/scr_config.yy",},},
+    {"id":{"name":"scr_interaction_outline","path":"scripts/scr_interaction_outline/scr_interaction_outline.yy",},},
     {"id":{"name":"scr_key_hint","path":"scripts/scr_key_hint/scr_key_hint.yy",},},
     {"id":{"name":"scr_keybinds","path":"scripts/scr_keybinds/scr_keybinds.yy",},},
     {"id":{"name":"scr_room_fade","path":"scripts/scr_room_fade/scr_room_fade.yy",},},

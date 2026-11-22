@@ -42,6 +42,10 @@ global.cfg = {
 	inspect_text_width: 0.85,
 	inspect_text_scale: 2,
 
+	// outline on the object J would act on right now; width in room pixels
+	interact_outline_color: c_yellow,
+	interact_outline_width: 1,
+
 	// bomb
 	bomb_fall_speed: 36,   // pixels per frame
 	bomb_explosion_diameter: 160,
