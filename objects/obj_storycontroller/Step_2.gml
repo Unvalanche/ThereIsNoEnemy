@@ -6,7 +6,9 @@ if (is_undefined(command_wait) && player.state != "control_locked" && player.sta
     // The controller has no mask, so the trigger is queried with the player's mask.
     var _trigger = noone;
     with (player) _trigger = instance_place(x, y, obj_story_trigger);
-    if (_trigger != noone && !_trigger.activated) {
+    // A trigger whose `requires` node has not played yet is ignored and stays unfired.
+    if (_trigger != noone && !_trigger.activated
+        && (_trigger.requires == "" || ChatterboxGetVisited(_trigger.requires, story_file))) {
         _trigger.activated = true;
         _reached = _trigger.node;
     }

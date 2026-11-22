@@ -1,16 +1,3 @@
-title: Opening
----
-Where is everyone?
-<<stop>>
-===
-
-
-title: Bombs
----
-Bombs start falling
-<<stop>>
-===
-
 title: Dialogue
 ---
 <<player_setcontrol(false)>>
@@ -34,7 +21,6 @@ Doctor: That's all I can do for now.
 
 title: End
 ---
-[shake]BOOM![/shake]
-Act I complete
-<<stop>>
+<<player_setcontrol(false)>>
+<<room_transition_fade("BlockOut_Battlefield_Street", 0.8, 0.8, 1.0, 49, 2734)>>
 ===

@@ -10,6 +10,7 @@
     {"name":"inst_hosp_camera","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_hosp_story_controller","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_hosp_trigger_dialogue","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
+    {"name":"inst_hosp_trigger_end","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_1C81F1F9","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"inst_5E7D1C9A","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
     {"name":"door","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},
@@ -36,6 +37,10 @@
         {"$GMRInstance":"v4","%Name":"inst_hosp_trigger_dialogue","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_trigger_dialogue","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Dialogue",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":6.75,"x":744.0,"y":996.0,},
+        {"$GMRInstance":"v4","%Name":"inst_hosp_trigger_end","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_hosp_trigger_end","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"End",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"requires","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Dialogue",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":6.75,"x":612.0,"y":996.0,},
         {"$GMRInstance":"v4","%Name":"inst_5350B789","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5350B789","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"speaker","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Doctor",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":876.0,"y":1104.0,},
