@@ -1,0 +1,38 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_home_room_assets_small",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"ts_home_room_assets_small",
+  "out_columns":209,
+  "out_tilehborder":1,
+  "out_tilevborder":1,
+  "parent":{
+    "name":"Tile Sets",
+    "path":"folders/Tile Sets.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_home_room_assets_small",
+    "path":"sprites/spr_home_room_assets_small/spr_home_room_assets_small.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":1,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":1,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":43681,
+}

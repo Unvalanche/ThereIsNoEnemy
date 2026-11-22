@@ -4,6 +4,8 @@ enum KeyHint {
     confirm,
     skip,
     push_pull,
+    inspect,
+    close_inspect,
     count
 }
 
@@ -12,6 +14,8 @@ global.key_hint_text = [
     "Enter: Confirm",
     "Enter/Left Click: Skip",
     "Hold J: Push/Pull",
+    "J: Inspect",
+    "J/Enter/Click: Close",
 ];
 if (array_length(global.key_hint_text) != KeyHint.count) show_error("scr_key_hint: KeyHint and key_hint_text differ in length", true);
 
