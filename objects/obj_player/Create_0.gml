@@ -21,7 +21,8 @@ jump_buffer_frame = global.cfg.player_jump_buffer_frame;
 
 
 dragging_target = noone; 
-pushing_target = noone;  
+pushing_target = noone;
+inspecting_target = noone;  // read only while state == "inspecting"; obj_inspectable draws the close-up
 
 knockback = function(_horizontal_speed, _vertical_speed) {
     knockback_hori_speed = _horizontal_speed;

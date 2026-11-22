@@ -6,7 +6,8 @@ global.keybinds = {
     move_right: { keys: [ord("D"), vk_right] },
     run:        { keys: [vk_shift] },
     jump:       { keys: [vk_space, ord("W"), vk_up] },
-    grab:       { keys: [ord("J")] },                                   // [hint] push_pull
+    grab:       { keys: [ord("J")] },                                   // [hint] push_pull, inspect
+    close_inspect: { keys: [ord("J"), vk_enter], mouse: [mb_left] },    // [hint] close_inspect
 
     advance:         { keys: [vk_enter], mouse: [mb_left] },             // [hint] skip; skips typing and moves to the next line
     confirm_option:  { keys: [vk_enter] },                               // [hint] confirm

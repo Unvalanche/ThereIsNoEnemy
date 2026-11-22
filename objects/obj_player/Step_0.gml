@@ -71,12 +71,20 @@ switch (state)
 
 		var _corpse = grab_probe(obj_deadman_interactable);
 		var _box    = grab_probe(obj_box_interactable);
+		var _prop   = grab_probe(obj_inspectable);
 
 		if (_input_enabled && (_corpse != noone || _box != noone)) key_hint_show(KeyHint.push_pull);
+		if (_input_enabled && _prop != noone) key_hint_show(KeyHint.inspect);
 
 		if (_input_enabled && input_pressed(global.keybinds.grab))
 		{
-			if (_corpse != noone)
+			// Props never share a scene with corpses or boxes, so J has no conflict to resolve.
+			if (_prop != noone)
+			{
+				state = "inspecting";
+				inspecting_target = _prop;
+			}
+			else if (_corpse != noone)
 			{
 				state = "dragging";
 				dragging_target = _corpse;
@@ -155,6 +163,20 @@ switch (state)
             sprite_index = Pull;
             image_speed = 0;
         }
+		break;
+
+
+	case "inspecting":
+		// The opening J press was last frame, so it cannot close the view straight away.
+		if (!instance_exists(inspecting_target) || (_input_enabled && input_pressed(global.keybinds.close_inspect)))
+		{
+			state = "idle";
+			inspecting_target = noone;
+			break;
+		}
+		key_hint_show(KeyHint.close_inspect);
+		sprite_index = Idle;
+		image_index = 0;
 		break;
 
 

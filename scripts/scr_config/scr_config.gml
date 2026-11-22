@@ -37,6 +37,11 @@ global.cfg = {
 	key_hint_margin: 16,
 	key_hint_text_scale: 2,
 
+	// inspectable props: dim over the scene, description width as a share of the GUI width, text scale
+	inspect_dim_alpha: 0.75,
+	inspect_text_width: 0.85,
+	inspect_text_scale: 2,
+
 	// bomb
 	bomb_fall_speed: 36,   // pixels per frame
 	bomb_explosion_diameter: 160,
