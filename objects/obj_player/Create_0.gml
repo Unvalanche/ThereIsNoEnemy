@@ -23,6 +23,26 @@ jump_buffer_frame = global.cfg.player_jump_buffer_frame;
 dragging_target = noone; 
 pushing_target = noone;  
 
+set_character_skin = function()
+{
+	if (y < (room_height/2) && room != rm_hospital_demo)
+	{
+		anim_Idle = anim_battlefield_Idle
+		anim_Jump = anim_battlefield_Jump
+		anim_Pull = anim_battlefield_Pull
+		anim_Push = anim_battlefield_Pull
+		anim_Run = anim_battlefield_Run
+	}
+	else if (y > (room_height/2) || room == rm_hospital_demo)
+	{
+		anim_Idle = anim_street_Idle
+		anim_Jump = anim_street_Jump
+		anim_Pull = anim_street_Run
+		anim_Push = anim_street_Run
+		anim_Run = anim_street_Run
+	}
+};
+
 knockback = function(_horizontal_speed, _vertical_speed) {
     knockback_hori_speed = _horizontal_speed;
     hori_speed = _horizontal_speed;
@@ -90,6 +110,7 @@ elevator_arrive = function() {
 respawn_at_checkpoint = function() {
     x = checkpoint_x;
     y = checkpoint_y;
+	set_character_skin()
     vert_speed = 0;
     knockback_hori_speed = 0;
     dragging_target = noone;
@@ -115,6 +136,7 @@ flashback_pair = function(_inst) {
 flashback = function() {
     var _offset = global.cfg.flashback_offset_y;
     y += y < _offset ? _offset : -_offset;
+	set_character_skin()
     var _held = state == "dragging" ? dragging_target : (state == "pushing" ? pushing_target : noone);
     if (!instance_exists(_held)) return;
     var _pair = flashback_pair(_held);
@@ -132,3 +154,5 @@ flashback_point_inside = noone;
 respawn_finish = function() {
     if (state == "dying") state = "idle";
 };
+
+set_character_skin()

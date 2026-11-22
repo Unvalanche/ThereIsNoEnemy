@@ -49,12 +49,12 @@ switch (state)
 		
 		if (hori_speed == 0)
 		{
-			sprite_index = Idle;
+			sprite_index = anim_Idle;
 			image_index = 0;
 		}
 		else
 		{
-			sprite_index = Run;
+			sprite_index = anim_Run;
 			image_speed = 0.5;
 		}
 	
@@ -91,7 +91,7 @@ switch (state)
 			
 	case "jumping":
 		
-		sprite_index = Jump;
+		sprite_index = anim_Jump;
         image_speed = 0.5;
 
         hori_speed = _input_vector;
@@ -122,12 +122,12 @@ switch (state)
 		image_xscale = facing;
 		if (hori_speed != 0)
         {
-            sprite_index = Pull;
+            sprite_index = anim_Pull;
             image_speed = 0.5;
         }
         else
         {
-            sprite_index = Pull;
+            sprite_index = anim_Pull;
             image_speed = 0;
         }
 		break;
@@ -147,12 +147,12 @@ switch (state)
 		image_xscale = facing;
 		 if (hori_speed != 0)
         {
-            sprite_index = Pull;
+            sprite_index = anim_Pull;
             image_speed = 0.5;
         }
         else
         {
-            sprite_index = Pull;
+            sprite_index = anim_Pull;
             image_speed = 0;
         }
 		break;
@@ -161,7 +161,7 @@ switch (state)
 	case "control_locked":
 	case "dying":
 		// No movement, jump or grab; gravity and knockback below still apply.
-		sprite_index = Idle;
+		sprite_index = anim_Idle;
 		image_index = 0;
 		if (vert_speed >= 0 && place_meeting(x, y + 1, obj_solid))
 		{
@@ -227,9 +227,9 @@ if (_held_obj != noone)
 else
 {
 
-	if (place_meeting(x + hori_speed, y-4, obj_solid))
+	if (place_meeting(x + hori_speed, y, obj_solid))
 	{
-		while (!place_meeting(x + sign(hori_speed), y-4, obj_solid))
+		while (!place_meeting(x + sign(hori_speed), y, obj_solid))
 		{
 			x += sign(hori_speed);
 		}
