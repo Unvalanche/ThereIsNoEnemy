@@ -39,8 +39,8 @@ set_character_skin = function()
 	{
 		anim_Idle = anim_street_Idle
 		anim_Jump = anim_street_Jump
-		anim_Pull = anim_street_Run
-		anim_Push = anim_street_Run
+		anim_Pull = anim_street_Push
+		anim_Push = anim_street_Push
 		anim_Run = anim_street_Run
 	}
 };
@@ -112,6 +112,7 @@ elevator_arrive = function() {
 respawn_at_checkpoint = function() {
     x = checkpoint_x;
     y = checkpoint_y;
+	for (var _lift = 0; _lift < 48 && place_meeting(x, y, obj_solid); _lift++) y -= 1;
 	set_character_skin()
     vert_speed = 0;
     knockback_hori_speed = 0;

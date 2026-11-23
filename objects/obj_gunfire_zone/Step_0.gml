@@ -7,6 +7,9 @@ if (trigger == false)
 	if (coldown <= 0)
 	{
 		trigger = true;
+		sprite_index = anim_gunfire_zone;
+		image_index = 0;
+		image_speed = 0.5;
 		coldown = game_get_speed(gamespeed_fps) * 3;
 	}
 }
@@ -21,6 +24,8 @@ else
 	if (coldown <= 0)
 	{
 		trigger = false;
+		image_index = 8;
+		image_speed = 0;
 		coldown = game_get_speed(gamespeed_fps) * 3;
 	}
 }

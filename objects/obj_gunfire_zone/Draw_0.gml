@@ -19,3 +19,8 @@ draw_rectangle(left_edge, top_edge, right_edge, bottom_edge, false);
 
 draw_set_alpha(1); 
 draw_set_color(c_white);
+
+if(trigger = true)
+{
+	draw_self()	
+}

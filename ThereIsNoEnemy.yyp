@@ -11,6 +11,8 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Animation","folderPath":"folders/Animation.yy","name":"Animation","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"gunfirezone","folderPath":"folders/Animation/gunfirezone.yy","name":"gunfirezone","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"player","folderPath":"folders/Animation/player.yy","name":"player","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"autotesting","folderPath":"folders/autotesting.yy","name":"autotesting","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Extensions","folderPath":"folders/Extensions.yy","name":"Extensions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Chatterbox","folderPath":"folders/Extensions/Chatterbox.yy","name":"Chatterbox","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -63,7 +65,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"ThereIsNoEnemy",
   "resources":[
@@ -385,8 +387,10 @@
     {"id":{"name":"anim_battlefield_Jump","path":"sprites/anim_battlefield_Jump/anim_battlefield_Jump.yy",},},
     {"id":{"name":"anim_battlefield_Pull","path":"sprites/anim_battlefield_Pull/anim_battlefield_Pull.yy",},},
     {"id":{"name":"anim_battlefield_Run","path":"sprites/anim_battlefield_Run/anim_battlefield_Run.yy",},},
+    {"id":{"name":"anim_gunfire_zone","path":"sprites/anim_gunfire_zone/anim_gunfire_zone.yy",},},
     {"id":{"name":"anim_street_Idle","path":"sprites/anim_street_Idle/anim_street_Idle.yy",},},
     {"id":{"name":"anim_street_Jump","path":"sprites/anim_street_Jump/anim_street_Jump.yy",},},
+    {"id":{"name":"anim_street_Push","path":"sprites/anim_street_Push/anim_street_Push.yy",},},
     {"id":{"name":"anim_street_Run","path":"sprites/anim_street_Run/anim_street_Run.yy",},},
     {"id":{"name":"scribble_fallback_bulletpoint","path":"sprites/scribble_fallback_bulletpoint/scribble_fallback_bulletpoint.yy",},},
     {"id":{"name":"spr_background_battlefield","path":"sprites/spr_background_battlefield/spr_background_battlefield.yy",},},
@@ -406,7 +410,6 @@
     {"id":{"name":"spr_dyingman_interactable","path":"sprites/spr_dyingman_interactable/spr_dyingman_interactable.yy",},},
     {"id":{"name":"spr_elevator","path":"sprites/spr_elevator/spr_elevator.yy",},},
     {"id":{"name":"spr_flag","path":"sprites/spr_flag/spr_flag.yy",},},
-    {"id":{"name":"spr_gunfire_zone","path":"sprites/spr_gunfire_zone/spr_gunfire_zone.yy",},},
     {"id":{"name":"spr_home_clipboard","path":"sprites/spr_home_clipboard/spr_home_clipboard.yy",},},
     {"id":{"name":"spr_home_document_blue","path":"sprites/spr_home_document_blue/spr_home_document_blue.yy",},},
     {"id":{"name":"spr_home_document_green","path":"sprites/spr_home_document_green/spr_home_document_green.yy",},},
