@@ -73,3 +73,9 @@ title: Ending
 <<story_delay(0.45)>>
 <<chapter_set(2)>>
 ===
+
+title: Home
+---
+<<player_setcontrol(false)>>
+<<chapter_set(4)>>
+===

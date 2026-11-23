@@ -18,11 +18,11 @@ function chatterbox_commands_register() {
     ChatterboxAddFunction("story_delay", story_delay);
 }
 
-// The story chapter the player is in (1 Battlefield, 2 Hospital, 3 Street); flashback points work only in Chapter 3.
+// The story chapter the player is in (1 Battlefield, 2 Hospital, 3 Street, 4 Home); flashback points work only in Chapter 3.
 global.current_chapter = 1;
 
 /// @description Enter a chapter: records it and fades to where that chapter starts.
-/// Usage: <<chapter_set(2)>> as a story node's final command; the F2 debug log uses chapter_goto_1/2/3 below.
+/// Usage: <<chapter_set(2)>> as a story node's final command; the F2 debug log uses chapter_goto_1/2/3/4 below.
 /// Returns the fade instance, or noone if the chapter is unknown or another transition is running.
 function chapter_set(_chapter) {
     var _start;
@@ -30,6 +30,7 @@ function chapter_set(_chapter) {
         case 1: _start = ["BlockOut_BattleFieldNStreet_001", undefined, undefined]; break;
         case 2: _start = ["rm_hospital_demo", undefined, undefined]; break;
         case 3: _start = ["BlockOut_BattleFieldNStreet_001", 3253, 2925]; break;
+        case 4: _start = ["rm_home", undefined, undefined]; break;
         default:
             show_error("chapter_set: unknown chapter " + string(_chapter), false);
             return noone;
@@ -43,6 +44,7 @@ function chapter_set(_chapter) {
 function chapter_goto_1() { chapter_set(1); }
 function chapter_goto_2() { chapter_set(2); }
 function chapter_goto_3() { chapter_set(3); }
+function chapter_goto_4() { chapter_set(4); }
 
 // Story version: like room_transition_fade, it is terminal and stops the source VM.
 function story_chapter_set(_chapter) {
