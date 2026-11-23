@@ -32,9 +32,12 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_gunfire_zone",
-    "path":"sprites/spr_gunfire_zone/spr_gunfire_zone.yy",
+    "name":"anim_gunfire_zone",
+    "path":"sprites/anim_gunfire_zone/anim_gunfire_zone.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"anim_gunfire_zone",
+    "path":"sprites/anim_gunfire_zone/anim_gunfire_zone.yy",
+  },
   "visible":true,
 }
