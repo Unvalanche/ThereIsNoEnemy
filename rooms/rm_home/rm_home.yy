@@ -11,10 +11,8 @@
     {"name":"inst_354550C1","path":"rooms/rm_home/rm_home.yy",},
     {"name":"inst_2CCA4D52","path":"rooms/rm_home/rm_home.yy",},
     {"name":"inst_7EBDB7F9","path":"rooms/rm_home/rm_home.yy",},
-    {"name":"inst_4549EDFA","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_35DF444C","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_461BBC23","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_6B2E91D4","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_50C9983F","path":"rooms/rm_home/rm_home.yy",},
+    {"name":"inst_15D0902E","path":"rooms/rm_home/rm_home.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -23,6 +21,8 @@
         {"$GMRInstance":"v4","%Name":"inst_8DF74D0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_8DF74D0","objectId":{"name":"obj_collision","path":"objects/obj_collision/obj_collision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":22.75,"scaleY":1.0,"x":538.0,"y":400.0,},
         {"$GMRInstance":"v4","%Name":"inst_354550C1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_354550C1","objectId":{"name":"obj_collision","path":"objects/obj_collision/obj_collision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":6.0,"x":721.0,"y":359.0,},
         {"$GMRInstance":"v4","%Name":"inst_2CCA4D52","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2CCA4D52","objectId":{"name":"obj_collision","path":"objects/obj_collision/obj_collision.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":6.0,"x":348.0,"y":359.0,},
+        {"$GMRInstance":"v4","%Name":"inst_50C9983F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_50C9983F","objectId":{"name":"obj_pill_bottle","path":"objects/obj_pill_bottle/obj_pill_bottle.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.28262502,"scaleY":0.282625,"x":538.0,"y":340.86877,},
+        {"$GMRInstance":"v4","%Name":"inst_15D0902E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_15D0902E","objectId":{"name":"obj_medal_box","path":"objects/obj_medal_box/obj_medal_box.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.19969967,"scaleY":0.19969968,"x":594.0,"y":352.70944,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Props","depth":50,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_7EBDB7F9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7EBDB7F9","objectId":{"name":"obj_mirror","path":"objects/obj_mirror/obj_mirror.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":360.0,"y":314.0,},

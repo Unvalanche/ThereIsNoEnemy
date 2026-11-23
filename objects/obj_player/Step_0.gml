@@ -186,7 +186,7 @@ switch (state)
 			break;
 		}
 		key_hint_show(KeyHint.close_inspect);
-		sprite_index = Idle;
+		sprite_index = anim_Idle;
 		image_index = 0;
 		break;
 
