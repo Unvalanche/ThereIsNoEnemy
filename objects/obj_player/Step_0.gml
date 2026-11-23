@@ -13,6 +13,8 @@ hori_speed = 0;
 
 var _input_vector = 0;
 var _speed = input_held(global.keybinds.run) ? running_speed : walk_speed;
+// The battlefield side is the upper half of the level; the street side below has no sprint hint.
+if (room == BlockOut_BattleFieldNStreet_001 && y < global.cfg.flashback_offset_y) key_hint_show(KeyHint.sprint);
 if (_input_enabled && input_held(global.keybinds.move_left))
 {
 	_input_vector = -_speed;
@@ -316,7 +318,7 @@ if (state == "dying") exit;
 // A flashback point works once; while locked it is neither triggered nor used up.
 var _flashback_point = instance_place(x, y, obj_flashback_point);
 if (_flashback_point != noone && _flashback_point != flashback_point_inside
-    && !_flashback_point.used && state != "control_locked")
+    && !_flashback_point.used && state != "control_locked" && global.current_chapter == 3)
 {
     _flashback_point.used = true;
     _flashback_point.flash = 1;

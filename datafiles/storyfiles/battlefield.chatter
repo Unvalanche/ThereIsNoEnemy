@@ -11,11 +11,6 @@ title: GunFireZone
 <<stop>>
 ===
 
-title: Tutorial_Sprint
----
-Sprint - Press Left Shift
-<<stop>>
-===
 
 title: GunFireZone_Stop
 ---
@@ -76,5 +71,5 @@ title: Ending
 <<player_setcontrol(false)>>
 <<player_knockback(12, -6)>>
 <<story_delay(0.45)>>
-<<room_transition_fade("rm_hospital_demo", 0.8, 0.8, 1.0)>>
+<<chapter_set(2)>>
 ===
