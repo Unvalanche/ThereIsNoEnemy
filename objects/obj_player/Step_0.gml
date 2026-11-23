@@ -82,7 +82,13 @@ switch (state)
 		{
 			interaction_target = noone;  // grabbed this frame, so no outline
 			// Props never share a scene with corpses or boxes, so J has no conflict to resolve.
-			if (_prop != noone)
+			if (_prop != noone && _prop.object_index == obj_mirror)
+			{
+				// The ending: locked for good, since nothing in the apartment unlocks the player.
+				set_control_enabled(false);
+				instance_create_depth(0, 0, 0, obj_ending);
+			}
+			else if (_prop != noone)
 			{
 				state = "inspecting";
 				inspecting_target = _prop;
