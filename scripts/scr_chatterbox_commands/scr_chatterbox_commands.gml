@@ -8,12 +8,46 @@ function chatterbox_commands_register() {
     ChatterboxAddFunction("bomb_drop", bomb_drop);
     ChatterboxAddFunction("bomb_explode", bomb_explode);
 
+    ChatterboxAddFunction("chapter_set", story_chapter_set);
+
     ChatterboxAddFunction("player_setcontrol", player_setcontrol);
     ChatterboxAddFunction("player_knockback", player_knockback);
 
     ChatterboxAddFunction("room_transition_fade", room_transition_fade);
 
     ChatterboxAddFunction("story_delay", story_delay);
+}
+
+// The story chapter the player is in (1 Battlefield, 2 Hospital, 3 Street); flashback points work only in Chapter 3.
+global.current_chapter = 1;
+
+/// @description Enter a chapter: records it and fades to where that chapter starts.
+/// Usage: <<chapter_set(2)>> as a story node's final command; the F2 debug log uses chapter_goto_1/2/3 below.
+/// Returns the fade instance, or noone if the chapter is unknown or another transition is running.
+function chapter_set(_chapter) {
+    var _start;
+    switch (_chapter) {
+        case 1: _start = ["BlockOut_BattleFieldNStreet_001", undefined, undefined]; break;
+        case 2: _start = ["rm_hospital_demo", undefined, undefined]; break;
+        case 3: _start = ["BlockOut_BattleFieldNStreet_001", 3253, 2925]; break;
+        default:
+            show_error("chapter_set: unknown chapter " + string(_chapter), false);
+            return noone;
+    }
+    var _fade = room_fade_start(_start[0], 0.8, 0.8, 1.0, _start[1], _start[2]);
+    if (instance_exists(_fade)) global.current_chapter = _chapter;
+    return _fade;
+}
+
+// Debug only: the F2 debug log cannot pass arguments, so each chapter gets its own command.
+function chapter_goto_1() { chapter_set(1); }
+function chapter_goto_2() { chapter_set(2); }
+function chapter_goto_3() { chapter_set(3); }
+
+// Story version: like room_transition_fade, it is terminal and stops the source VM.
+function story_chapter_set(_chapter) {
+    if (!instance_exists(chapter_set(_chapter))) return;
+    ChatterboxStop(vm);
 }
 
 // Each effect owns a named wait; dialogue can only continue the unnamed wait.

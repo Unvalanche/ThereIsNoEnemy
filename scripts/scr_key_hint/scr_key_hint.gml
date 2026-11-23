@@ -1,5 +1,6 @@
 // Every key hint, in on-screen order from top to bottom; a new hint is one line here and one in the text table.
 enum KeyHint {
+    sprint,
     switch_option,
     confirm,
     skip,
@@ -10,6 +11,7 @@ enum KeyHint {
 }
 
 global.key_hint_text = [
+    "Shift: Sprint",
     "W/S/Up/Down: Switch option",
     "Enter: Confirm",
     "Enter/Left Click: Skip",

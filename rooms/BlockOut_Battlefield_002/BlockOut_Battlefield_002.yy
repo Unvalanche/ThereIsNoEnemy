@@ -51,7 +51,6 @@
     {"name":"inst_10C2CAAE","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
     {"name":"inst_3D1900C0","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
     {"name":"inst_302C1994","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
-    {"name":"inst_3F88EB55","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
     {"name":"inst_5470FCCB","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
     {"name":"inst_43AD530F","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
     {"name":"inst_7DAA99DF","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},
@@ -121,9 +120,6 @@
         {"$GMRInstance":"v4","%Name":"inst_302C1994","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_302C1994","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"GunFireZone",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":44.5,"x":144.5,"y":200.0,},
-        {"$GMRInstance":"v4","%Name":"inst_3F88EB55","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3F88EB55","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Tutorial_Sprint",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":44.5,"x":335.0,"y":192.0,},
         {"$GMRInstance":"v4","%Name":"inst_5470FCCB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5470FCCB","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"GunFireZone_Stop",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":44.5,"x":808.0,"y":190.0,},

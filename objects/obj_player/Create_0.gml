@@ -138,6 +138,9 @@ flashback_pair = function(_inst) {
 flashback = function() {
     var _offset = global.cfg.flashback_offset_y;
     y += y < _offset ? _offset : -_offset;
+    // The two sides' floors can differ slightly; lift the player out of a wall it lands in.
+    // shortcut: gives up after 48 px and leaves the player stuck, raise it if a level needs more.
+    for (var _lift = 0; _lift < 48 && place_meeting(x, y, obj_solid); _lift++) y -= 1;
 	set_character_skin()
     var _held = state == "dragging" ? dragging_target : (state == "pushing" ? pushing_target : noone);
     if (!instance_exists(_held)) return;
