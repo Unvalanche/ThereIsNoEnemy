@@ -3,7 +3,7 @@
 global.room_keep = {};
 
 function room_keep_listed() {
-    return array_contains([BlockOut_Battlefield_Street], room);
+    return array_contains([BlockOut_BattleFieldNStreet_001], room);
 }
 
 /// @description Call at Room End. Records corpses, boxes, covers, armed tripwires, checkpoints and story triggers.
