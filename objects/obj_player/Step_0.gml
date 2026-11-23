@@ -13,6 +13,8 @@ hori_speed = 0;
 
 var _input_vector = 0;
 var _speed = input_held(global.keybinds.run) ? running_speed : walk_speed;
+// The battlefield side is the upper half of the level; the street side below has no sprint hint.
+if (room == BlockOut_BattleFieldNStreet_001 && y < global.cfg.flashback_offset_y) key_hint_show(KeyHint.sprint);
 if (_input_enabled && input_held(global.keybinds.move_left))
 {
 	_input_vector = -_speed;

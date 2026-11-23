@@ -4,7 +4,7 @@
 global.keybinds = {
     move_left:  { keys: [ord("A"), vk_left] },
     move_right: { keys: [ord("D"), vk_right] },
-    run:        { keys: [vk_shift] },
+    run:        { keys: [vk_shift] },                                   // [hint] sprint
     jump:       { keys: [vk_space, ord("W"), vk_up] },
     grab:       { keys: [ord("J")] },                                   // [hint] push_pull, inspect
     close_inspect: { keys: [ord("J"), vk_enter], mouse: [mb_left] },    // [hint] close_inspect
