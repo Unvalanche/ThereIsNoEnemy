@@ -9,7 +9,7 @@ global.keybinds = {
     grab:       { keys: [ord("J")] },                                   // [hint] push_pull, inspect
     close_inspect: { keys: [ord("J"), vk_enter], mouse: [mb_left] },    // [hint] close_inspect
 
-    advance:         { keys: [vk_enter], mouse: [mb_left] },             // [hint] skip; skips typing and moves to the next line
+    advance:         { keys: [vk_enter] },             // [hint] skip; skips typing and moves to the next line
     confirm_option:  { keys: [vk_enter] },                               // [hint] confirm
     option_up:       { keys: [ord("W"), vk_up] },                        // [hint] switch_option
     option_down:     { keys: [ord("S"), vk_down] },                      // [hint] switch_option

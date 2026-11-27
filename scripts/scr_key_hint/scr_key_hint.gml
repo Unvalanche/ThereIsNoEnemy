@@ -14,7 +14,7 @@ global.key_hint_text = [
     "Shift: Sprint",
     "W/S/Up/Down: Switch option",
     "Enter: Confirm",
-    "Enter/Left Click: Skip",
+    "Enter: Skip",
     "Hold J: Push/Pull",
     "J: Inspect",
     "J/Enter/Click: Close",
