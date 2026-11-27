@@ -10,8 +10,8 @@
   "name":"obj_inspectable",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Inspectable",
+    "path":"folders/Objects/Inspectable.yy",
   },
   "parentObjectId":null,
   "persistent":false,

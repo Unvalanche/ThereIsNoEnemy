@@ -6,8 +6,8 @@
   "name":"obj_letter_blue",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Inspectable",
+    "path":"folders/Objects/Inspectable.yy",
   },
   "parentObjectId":{
     "name":"obj_inspectable",

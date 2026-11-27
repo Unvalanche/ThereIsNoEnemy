@@ -4,10 +4,12 @@
   "eventList":[],
   "managed":true,
   "name":"obj_medal_box",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},"propertyId":{"name":"inspect_text","path":"objects/obj_inspectable/obj_inspectable.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"This is a example text",},
+  ],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Inspectable",
+    "path":"folders/Objects/Inspectable.yy",
   },
   "parentObjectId":{
     "name":"obj_inspectable",

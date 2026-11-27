@@ -6,8 +6,8 @@
   "name":"obj_clipboard",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Inspectable",
+    "path":"folders/Objects/Inspectable.yy",
   },
   "parentObjectId":{
     "name":"obj_inspectable",
