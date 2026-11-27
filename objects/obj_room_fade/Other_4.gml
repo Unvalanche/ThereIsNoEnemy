@@ -4,7 +4,6 @@ if (phase != "switch" || room != target_room) {
     exit;
 }
 // A story arrival point replaces the Room start position, including as the current checkpoint.
-// The camera cuts to the player's side on its next Step, still under full black.
 if (!is_undefined(arrive_x)) {
     with (obj_player) {
         x = other.arrive_x;
@@ -12,6 +11,7 @@ if (!is_undefined(arrive_x)) {
         checkpoint_x = x;
         checkpoint_y = y;
     }
+    with (obj_camera01) cut_to_follow();
 }
 phase = "arrival";
 elapsed = 0;

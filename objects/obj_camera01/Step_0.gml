@@ -1,14 +1,10 @@
 
 if (follow != noone)
 {
-    // Stay inside the side the player is on; cut straight there when the player changes side.
+    aim_at_follow();
+    // A flashback changes side; cut straight there instead of gliding across the split.
     var _split = global.cfg.flashback_offset_y;
-    var _on_street = follow.y >= _split;
-    var _top = _on_street ? _split : 0;
-    var _bottom = _on_street ? room_height : min(_split, room_height);
-    x_target = clamp(follow.x, camera_width * 0.5, room_width - camera_width * 0.5);
-    y_target = clamp(follow.y, _top + camera_height * 0.5, _bottom - camera_height * 0.5);
-    if ((y >= _split) != _on_street) { x = x_target; y = y_target; }
+    if ((y >= _split) != (y_target >= _split)) { x = x_target; y = y_target; }
 }
 
 x += (x_target-x)/25;

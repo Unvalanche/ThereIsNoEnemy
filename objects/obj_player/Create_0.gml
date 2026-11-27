@@ -100,13 +100,7 @@ elevator_arrive = function() {
     y = elevator_target.y;
     vert_speed = 0;
     elevator_target.armed = false;
-    // Reframe the hospital destination while the screen is still black.
-    if (room == rm_hospital_demo) {
-        with (obj_camera01) {
-            x = clamp(other.x, camera_width * 0.5, room_width - camera_width * 0.5);
-            y = clamp(other.y, camera_height * 0.5, room_height - camera_height * 0.5);
-        }
-    }
+    with (obj_camera01) cut_to_follow();
 };
 // Runs at full black: releases the grab and resets pushables and tripwires; the story state is kept.
 respawn_at_checkpoint = function() {
@@ -114,6 +108,7 @@ respawn_at_checkpoint = function() {
     y = checkpoint_y;
 	for (var _lift = 0; _lift < 48 && place_meeting(x, y, obj_solid); _lift++) y -= 1;
 	set_character_skin()
+    with (obj_camera01) cut_to_follow();
     vert_speed = 0;
     knockback_hori_speed = 0;
     dragging_target = noone;
