@@ -1,4 +1,5 @@
-window_set_size(1280, 720)
+// obj_player is recreated every room; only size the window once so player resizes survive room changes.
+if (!variable_global_exists("window_sized")) { window_set_size(1280, 720); global.window_sized = true; }
 var _D_coldown = global.cfg.player_death_coldown;
 walk_speed = global.cfg.player_walk_speed;       
 running_speed = global.cfg.player_running_speed;    
