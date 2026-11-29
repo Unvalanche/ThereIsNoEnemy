@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_story_trigger",
-    "path":"sprites/spr_story_trigger/spr_story_trigger.yy",
+    "name":"spr_checkpoint",
+    "path":"sprites/spr_checkpoint/spr_checkpoint.yy",
   },
   "spriteMaskId":null,
   "visible":false,
