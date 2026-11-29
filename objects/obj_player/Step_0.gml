@@ -341,6 +341,14 @@ if (_checkpoint != noone && !_checkpoint.activated) {
     // The player's origin is at its feet, so respawn at the checkpoint's bottom-center.
     checkpoint_x = (_checkpoint.bbox_left + _checkpoint.bbox_right + 1) / 2;
     checkpoint_y = _checkpoint.bbox_bottom + 1;
+    // Respawn resets to xstart/ystart, so this moment becomes the respawn state.
+    var _alive = [];
+    with (obj_deadman_interactable) { xstart = x; ystart = y; array_push(_alive, id); }
+    with (obj_box_interactable) { xstart = x; ystart = y; }
+    // Corpses still deactivated were blown away before this checkpoint; they and exploded tripwires stay gone.
+    instance_activate_object(obj_deadman_interactable);
+    with (obj_deadman_interactable) if (!array_contains(_alive, id)) instance_destroy();
+    with (obj_tripwire) if (!armed) instance_destroy();
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.

@@ -105,7 +105,7 @@ elevator_arrive = function() {
     elevator_target.armed = false;
     with (obj_camera01) cut_to_follow();
 };
-// Runs at full black: releases the grab and resets pushables and tripwires; the story state is kept.
+// Runs at full black: releases the grab and resets pushables and tripwires to the last checkpoint passed; the story state is kept.
 respawn_at_checkpoint = function() {
     x = checkpoint_x;
     y = checkpoint_y;
