@@ -25,9 +25,9 @@ pushing_target = noone;
 interaction_target = noone;  // what J would act on this frame; the target draws its own outline
 inspecting_target = noone;  // read only while state == "inspecting"; obj_inspectable draws the close-up
 
-set_character_skin = function()
+set_character_skin = function(is_battlefield)
 {
-	if (y < (room_height/2) && room != rm_hospital_demo)
+	if (is_battlefield)
 	{
 		anim_Idle = anim_battlefield_Idle
 		anim_Jump = anim_battlefield_Jump
@@ -35,7 +35,7 @@ set_character_skin = function()
 		anim_Push = anim_battlefield_Pull
 		anim_Run = anim_battlefield_Run
 	}
-	else if (y > (room_height/2) || room == rm_hospital_demo)
+	else
 	{
 		anim_Idle = anim_street_Idle
 		anim_Jump = anim_street_Jump
@@ -44,6 +44,8 @@ set_character_skin = function()
 		anim_Run = anim_street_Run
 	}
 };
+
+set_character_skin(true);
 
 knockback = function(_horizontal_speed, _vertical_speed) {
     knockback_hori_speed = _horizontal_speed;
@@ -107,7 +109,6 @@ respawn_at_checkpoint = function() {
     x = checkpoint_x;
     y = checkpoint_y;
 	for (var _lift = 0; _lift < 48 && place_meeting(x, y, obj_solid); _lift++) y -= 1;
-	set_character_skin()
     with (obj_camera01) cut_to_follow();
     vert_speed = 0;
     knockback_hori_speed = 0;
@@ -137,7 +138,6 @@ flashback = function() {
     // The two sides' floors can differ slightly; lift the player out of a wall it lands in.
     // shortcut: gives up after 48 px and leaves the player stuck, raise it if a level needs more.
     for (var _lift = 0; _lift < 48 && place_meeting(x, y, obj_solid); _lift++) y -= 1;
-	set_character_skin()
     var _held = state == "dragging" ? dragging_target : (state == "pushing" ? pushing_target : noone);
     if (!instance_exists(_held)) return;
     var _pair = flashback_pair(_held);
@@ -155,5 +155,3 @@ flashback_point_inside = noone;
 respawn_finish = function() {
     if (state == "dying") state = "idle";
 };
-
-set_character_skin()

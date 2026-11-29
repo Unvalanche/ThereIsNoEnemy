@@ -7,5 +7,6 @@ top_edge = bbox_top - _offset;
 bottom_edge = bbox_bottom;
 
 trigger = false;
+damage = true;
 
 coldown = game_get_speed(gamespeed_fps) * _cooldown;
