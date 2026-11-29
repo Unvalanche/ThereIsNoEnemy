@@ -119,7 +119,7 @@ respawn_at_checkpoint = function() {
     with (obj_deadman_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_tripwire) { armed = true; visible = true; }
-    with (obj_flashback_point) used = false;
+    with (obj_flashback_point) used = checkpoint_used;
 };
 
 // The strip in front of the player where a grab can start; _target is an object or an instance.

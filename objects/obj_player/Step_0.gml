@@ -349,6 +349,8 @@ if (_checkpoint != noone && !_checkpoint.activated) {
     instance_activate_object(obj_deadman_interactable);
     with (obj_deadman_interactable) if (!array_contains(_alive, id)) instance_destroy();
     with (obj_tripwire) if (!armed) instance_destroy();
+    // Not destroyed: a point used this very frame must still draw its flash.
+    with (obj_flashback_point) checkpoint_used = used;
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
