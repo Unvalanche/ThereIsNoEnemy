@@ -2,9 +2,15 @@
 if (follow != noone)
 {
     aim_at_follow();
-    // A flashback changes side; cut straight there instead of gliding across the split.
+    // A flashback changes side; jump by the same offset as the player (keeping the glide lag) so it stays put on screen.
     var _split = global.cfg.flashback_offset_y;
-    if ((y >= _split) != (y_target >= _split)) { x = x_target; y = y_target; }
+    if ((y >= _split) != (y_target >= _split))
+    {
+        var _on_street = y_target >= _split;
+        y = clamp(y + (_on_street ? _split : -_split),
+            (_on_street ? _split : 0) + camera_height * 0.5,
+            (_on_street ? room_height : min(_split, room_height)) - camera_height * 0.5);
+    }
 }
 
 x += (x_target-x)/25;
