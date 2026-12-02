@@ -93,6 +93,7 @@
     {"id":{"name":"obj_flashback_point","path":"objects/obj_flashback_point/obj_flashback_point.yy",},},
     {"id":{"name":"obj_gunfire_zone","path":"objects/obj_gunfire_zone/obj_gunfire_zone.yy",},},
     {"id":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},},
+    {"id":{"name":"obj_intro","path":"objects/obj_intro/obj_intro.yy",},},
     {"id":{"name":"obj_key_hints","path":"objects/obj_key_hints/obj_key_hints.yy",},},
     {"id":{"name":"obj_letter_blue","path":"objects/obj_letter_blue/obj_letter_blue.yy",},},
     {"id":{"name":"obj_letter_green","path":"objects/obj_letter_green/obj_letter_green.yy",},},
@@ -121,6 +122,7 @@
     {"id":{"name":"rm_branch_demo","path":"rooms/rm_branch_demo/rm_branch_demo.yy",},},
     {"id":{"name":"rm_home","path":"rooms/rm_home/rm_home.yy",},},
     {"id":{"name":"rm_hospital_demo","path":"rooms/rm_hospital_demo/rm_hospital_demo.yy",},},
+    {"id":{"name":"rm_intro","path":"rooms/rm_intro/rm_intro.yy",},},
     {"id":{"name":"rm_test_tripwire","path":"rooms/rm_test_tripwire/rm_test_tripwire.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
@@ -451,6 +453,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"rm_intro","path":"rooms/rm_intro/rm_intro.yy",},},
     {"roomId":{"name":"BlockOut_BattleFieldNStreet_001","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},},
     {"roomId":{"name":"BlockOut_Battlefield_Street","path":"rooms/BlockOut_Battlefield_Street/BlockOut_Battlefield_Street.yy",},},
     {"roomId":{"name":"BlockOut_Battlefield_002","path":"rooms/BlockOut_Battlefield_002/BlockOut_Battlefield_002.yy",},},
