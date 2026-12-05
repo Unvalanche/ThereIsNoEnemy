@@ -27,7 +27,7 @@ It smells sickening...
 title: Deadman_Cliff
 ---
 I can hear faint breathing.
-Maybe I can save him?
+Maybe I can bring him?
 <<stop>>
 ===
 
@@ -59,7 +59,7 @@ title: Panic_04
 title: Dyingman_Hole
 ---
 dying_allied_soldier: Please! Help me!
-dying_allied_soldier: I just wanna go home!
+dying_allied_soldier: Please take me to a safe place!!
 dying_allied_soldier: I wanna see my family again...
 <<stop>>
 ===
