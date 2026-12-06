@@ -26,6 +26,14 @@ pushing_target = noone;
 interaction_target = noone;  // what J would act on this frame; the target draws its own outline
 inspecting_target = noone;  // read only while state == "inspecting"; obj_inspectable draws the close-up
 
+move_sound_id = -1;
+drag_pull_sound_id = -1;
+current_move_sound = noone;
+
+previous_grounded = true;
+
+
+
 set_character_skin = function(is_battlefield)
 {
 	if (is_battlefield)
@@ -84,6 +92,10 @@ black_fade = function(_fade_out, _black_hold, _fade_in, _on_black) {
         on_black: _on_black, on_done: respawn_finish });
 };
 respawn = function() {
+	if (!audio_is_playing(snd_hurt_grunt_01))
+	{
+		audio_play_sound(snd_hurt_grunt_01, 80, false);
+	}
     black_fade(global.cfg.respawn_fade_out, global.cfg.respawn_black_hold,
         global.cfg.respawn_fade_in, respawn_at_checkpoint);
 };
@@ -120,6 +132,7 @@ respawn_at_checkpoint = function() {
     with (obj_box_interactable) { x = xstart; y = ystart; vert_speed = 0; }
     with (obj_tripwire) { armed = true; visible = true; }
     with (obj_flashback_point) used = checkpoint_used;
+	
 };
 
 // The strip in front of the player where a grab can start; _target is an object or an instance.
@@ -136,6 +149,17 @@ flashback_pair = function(_inst) {
 flashback = function() {
     var _offset = global.cfg.flashback_offset_y;
     var _grounded = place_meeting(x, y + 1, obj_solid);
+	if(y <= global.cfg.flashback_offset_y)
+	{
+		if (!audio_is_playing(snd_flashback_returnStreet))
+		{
+			audio_play_sound(snd_flashback_returnStreet, 80, false)
+		}
+	}
+	else if (!audio_is_playing(snd_flashback_toBattlefield))
+	{
+		audio_play_sound(snd_flashback_toBattlefield, 80, false)
+	}
     y += y < _offset ? _offset : -_offset;
     // The two sides' floors can differ slightly; lift the player out of a wall it lands in.
     // shortcut: gives up after 48 px and leaves the player stuck, raise it if a level needs more.
