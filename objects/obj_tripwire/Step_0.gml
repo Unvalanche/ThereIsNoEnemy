@@ -20,7 +20,7 @@ if (place_meeting(x, y, obj_player)
 		_player.respawn();
 		if (!audio_is_playing(snd_respawn_breath))
 		{
-			audio_play_sound(snd_respawn_breath, 80, false, 5.0);
+			audio_play_sound(snd_respawn_breath, 80, false);
 		}
 	}
     // A corpse that set off the mine is blown away; respawn_at_checkpoint brings it back unless a checkpoint was passed since.

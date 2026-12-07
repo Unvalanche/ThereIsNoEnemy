@@ -323,7 +323,7 @@ if (_target_sound!= noone)
 {
 	if (move_sound_id == -1 || !audio_is_playing(move_sound_id))
 	{
-		move_sound_id = audio_play_sound(_target_sound,80,false,5.0)
+		move_sound_id = audio_play_sound(_target_sound,80,false)
 	}
 }
 
@@ -333,16 +333,16 @@ if (!previous_grounded && grounded)
 	{
 		if(y < global.cfg.flashback_offset_y)
 		{
-			audio_play_sound(snd_land_grass, 80, false, 1.0)
+			audio_play_sound(snd_land_grass, 80, false)
 		}
 		else
 		{
-			audio_play_sound(snd_land_tile,80,false,1.0)
+			audio_play_sound(snd_land_tile,80,false)
 		}
 	}
 	else
 	{
-		audio_play_sound(snd_land_tile,80,false,1.0)
+		audio_play_sound(snd_land_tile,80,false)
 	}
 }
 previous_grounded = grounded;

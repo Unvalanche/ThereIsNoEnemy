@@ -38,7 +38,7 @@ else
 	    {
 			if (!audio_is_playing(snd_respawn_breath))
 			{
-				audio_play_sound(snd_respawn_breath, 80, false, 8.0);
+				audio_play_sound(snd_respawn_breath, 80, false);
 			}
 	        _player.respawn();
 	    }
