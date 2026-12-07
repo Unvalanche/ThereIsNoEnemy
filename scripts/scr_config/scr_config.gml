@@ -92,6 +92,12 @@ global.cfg = {
 		[snd_warzone_bgm, 1],
 	],
 
+	// positional sounds (gunfire zone, bomb), room pixels from the player: full volume within ref, silent from max
+	audio_falloff_ref: 160,
+	audio_falloff_max: 640,
+	// how far the listener sits in front of the room: larger keeps sounds nearer the centre, smaller splits left/right more
+	audio_listener_depth: 300,
+
 };
 
 // Gains go on the sound assets, so every play picks them up (Scribble's typing ticks included).
@@ -100,3 +106,11 @@ for (var _i = 0; _i < array_length(global.cfg.audio_gain); _i++)
 {
 	audio_sound_gain(global.cfg.audio_gain[_i][0], global.cfg.audio_gain[_i][1], 0);
 }
+
+// Positional sounds lie on the room plane (z 0); obj_player keeps the listener audio_listener_depth in front of it,
+// so left/right follows the angle to the sound. The falloff distances are widened by that depth to stay measured along the room.
+audio_falloff_set_model(audio_falloff_linear_distance_clamped);
+// Room y points down, so the listener's up is -y (meant to put +x in the right ear; check by ear, flip the sign if swapped).
+audio_listener_orientation(0, 0, 1, 0, -1, 0);
+global.audio_falloff_ref = point_distance(0, 0, global.cfg.audio_falloff_ref, global.cfg.audio_listener_depth);
+global.audio_falloff_max = point_distance(0, 0, global.cfg.audio_falloff_max, global.cfg.audio_listener_depth);

@@ -4,6 +4,9 @@ if (input_pressed(global.keybinds.toggle_debug_log))
 	show_debug_log(!is_debug_overlay_open());
 }
 
+// Positional sounds are heard from the player (see the audio setup in scr_config).
+audio_listener_position(x, y, -global.cfg.audio_listener_depth);
+
 // Console typing must not also move or jump the player.
 var _input_enabled = !is_keyboard_used_debug_overlay();
 
