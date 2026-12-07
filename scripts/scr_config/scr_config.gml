@@ -26,6 +26,7 @@ global.cfg = {
 
 	// speech
 	speech_hold_seconds: 3,
+	hospital_choice_seconds: 10,
 	
 	// dialogue option box; padding in GUI pixels, not scaled
 	dialogue_option_padding: 12,

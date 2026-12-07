@@ -37,6 +37,10 @@ if (_reached != "") {
         if (input_pressed(_select_binds[_i])) { _picked = _i; break; }
     }
     if (input_pressed(global.keybinds.confirm_option)) _picked = option_highlight;
+    if (_picked < 0 && choice_seconds_left > 0) {
+        choice_seconds_left = max(0, choice_seconds_left - delta_time / 1000000);
+        if (choice_seconds_left == 0) _picked = 0; // Calm, regardless of the highlight.
+    }
     if (_picked < 0) {
         if (input_pressed(global.keybinds.option_down)) highlight_option((option_highlight + 1) mod _count);
         if (input_pressed(global.keybinds.option_up)) highlight_option((option_highlight - 1 + _count) mod _count);
