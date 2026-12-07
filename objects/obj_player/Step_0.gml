@@ -17,6 +17,7 @@ var _speed = input_held(global.keybinds.run) ? running_speed : walk_speed;
 if (room == BlockOut_BattleFieldNStreet_001 && y < global.cfg.flashback_offset_y) key_hint_show(KeyHint.sprint);
 // Same split picks the skin; Hospital and Home use the street skin.
 set_character_skin(room == BlockOut_BattleFieldNStreet_001 && y < global.cfg.flashback_offset_y);
+
 if (_input_enabled && input_held(global.keybinds.move_left))
 {
 	_input_vector = -_speed;
@@ -96,6 +97,7 @@ switch (state)
 			{
 				state = "inspecting";
 				inspecting_target = _prop;
+				audio_play_sound(_prop.inspect_open_sound, 80, false);
 			}
 			else if (_corpse != noone)
 			{
@@ -183,6 +185,7 @@ switch (state)
 		// The opening J press was last frame, so it cannot close the view straight away.
 		if (!instance_exists(inspecting_target) || (_input_enabled && input_pressed(global.keybinds.close_inspect)))
 		{
+			if (instance_exists(inspecting_target)) audio_play_sound(inspecting_target.inspect_close_sound, 80, false);
 			state = "idle";
 			inspecting_target = noone;
 			break;
@@ -273,7 +276,76 @@ else
 	x += hori_speed;
 }
 
+if(hori_speed != 0 && _held_obj != noone && state!="control_locked")
+{
+	if (drag_pull_sound_id == -1 || !audio_is_playing(drag_pull_sound_id))
+	{
+		drag_pull_sound_id = audio_play_sound(snd_drag_pull_something, 80, true)
+	}
+}
+else if (drag_pull_sound_id != -1)
+{
+	audio_stop_sound(drag_pull_sound_id);
+	drag_pull_sound_id = -1;
+}
 
+var _target_sound = noone;
+if (state != "control_locked" && grounded && hori_speed != 0)
+{
+	if (room == BlockOut_BattleFieldNStreet_001)
+	{
+		if(y < global.cfg.flashback_offset_y)
+		{
+			_target_sound = snd_walk_on_grass;
+		}
+		else
+		{
+			_target_sound = snd_walk_on_sideway;
+		}
+	}
+	else
+	{
+		_target_sound = snd_walk_on_sideway;
+	}
+}
+
+if (current_move_sound != _target_sound)
+{
+	if(move_sound_id != -1)
+	{
+		audio_stop_sound(move_sound_id);
+		move_sound_id = -1;
+	}
+	current_move_sound = _target_sound;
+}
+
+if (_target_sound!= noone)
+{
+	if (move_sound_id == -1 || !audio_is_playing(move_sound_id))
+	{
+		move_sound_id = audio_play_sound(_target_sound,80,false,5.0)
+	}
+}
+
+if (!previous_grounded && grounded)
+{
+	if (room == BlockOut_BattleFieldNStreet_001)
+	{
+		if(y < global.cfg.flashback_offset_y)
+		{
+			audio_play_sound(snd_land_grass, 80, false, 1.0)
+		}
+		else
+		{
+			audio_play_sound(snd_land_tile,80,false,1.0)
+		}
+	}
+	else
+	{
+		audio_play_sound(snd_land_tile,80,false,1.0)
+	}
+}
+previous_grounded = grounded;
 
 if (_held_obj != noone) _held_obj.y -= 100000;
 
@@ -354,4 +426,8 @@ if (_checkpoint != noone && !_checkpoint.activated) {
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
-if (state != "control_locked" && (place_meeting(x, y, obj_spike) || place_meeting(x, y, obj_water))) respawn();
+if (state != "control_locked")
+{
+	if (place_meeting(x, y, obj_water)) respawn(snd_death_water);
+	else if (place_meeting(x, y, obj_spike)) respawn();
+}

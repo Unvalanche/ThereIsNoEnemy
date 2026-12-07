@@ -94,10 +94,6 @@
     {"name":"inst_7CCEED00","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_3E667B78","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_7064D27B","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
-    {"name":"inst_4549EDFA","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_35DF444C","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_461BBC23","path":"roomui/RoomUI/RoomUI.yy",},
-    {"name":"inst_6B2E91D4","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_517D0807","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_55493C0D","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_101215DF","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
@@ -109,6 +105,7 @@
     {"name":"inst_54C385EE","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_2297FBA0","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_18A03FFF","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
+    {"name":"inst_36987177","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -246,6 +243,7 @@
         {"$GMRInstance":"v4","%Name":"inst_54C385EE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_54C385EE","objectId":{"name":"obj_checkpoint","path":"objects/obj_checkpoint/obj_checkpoint.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5625,"x":2293.25,"y":2748.5,},
         {"$GMRInstance":"v4","%Name":"inst_2297FBA0","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2297FBA0","objectId":{"name":"obj_checkpoint","path":"objects/obj_checkpoint/obj_checkpoint.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5625,"x":1824.25,"y":2576.0,},
         {"$GMRInstance":"v4","%Name":"inst_18A03FFF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_18A03FFF","objectId":{"name":"obj_checkpoint","path":"objects/obj_checkpoint/obj_checkpoint.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":11.5625,"x":1242.0,"y":2557.0,},
+        {"$GMRInstance":"v4","%Name":"inst_36987177","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_36987177","objectId":{"name":"obj_audio_controller","path":"objects/obj_audio_controller/obj_audio_controller.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":768.0,"y":144.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Battlefield_Objects_Interactable","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Battlefield_Objects_Interactable","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":207,"SerialiseWidth":207,"TileCompressedData":[
           -94,0,-113,-2147483648,-94,0,-113,-2147483648,-94,0,-113,-2147483648,-94,0,-113,-2147483648,-94,0,-113,

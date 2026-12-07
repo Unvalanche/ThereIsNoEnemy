@@ -38,8 +38,8 @@ if (_reached != "") {
     }
     if (input_pressed(global.keybinds.confirm_option)) _picked = option_highlight;
     if (_picked < 0) {
-        if (input_pressed(global.keybinds.option_down)) option_highlight = (option_highlight + 1) mod _count;
-        if (input_pressed(global.keybinds.option_up)) option_highlight = (option_highlight - 1 + _count) mod _count;
+        if (input_pressed(global.keybinds.option_down)) highlight_option((option_highlight + 1) mod _count);
+        if (input_pressed(global.keybinds.option_up)) highlight_option((option_highlight - 1 + _count) mod _count);
         exit;
     }
     select_option(_picked);
