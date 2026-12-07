@@ -10,10 +10,6 @@ if (trigger == false)
 		image_index = 0;
 		image_speed = 0.5;
 		coldown = game_get_speed(gamespeed_fps) * 3;
-		if (obj_player.y < global.cfg.flashback_offset_y)
-		{
-			gunfire_id = audio_play_sound(snd_danger_zone_shot_fire, 80, true)
-		}
 	}
 }
 else
@@ -38,7 +34,7 @@ else
 	    {
 			if (!audio_is_playing(snd_respawn_breath))
 			{
-				audio_play_sound(snd_respawn_breath, 80, false, 8.0);
+				audio_play_sound(snd_respawn_breath, 80, false);
 			}
 	        _player.respawn();
 	    }
@@ -57,20 +53,18 @@ else
 		}
 }
 
-var _cam = view_camera[0];
+// Gunfire comes from the zone's point nearest the player: full and centred inside the zone; distance alone fades it
+// out, the other flashback side included.
+if (instance_exists(obj_player))
+{
+    audio_emitter_position(emitter, clamp(obj_player.x, left_edge, right_edge), clamp(obj_player.y, top_edge, bottom_edge), 0);
+}
 
-var _cam_left = camera_get_view_x(_cam);
-var _cam_top = camera_get_view_y(_cam);
-var _cam_right = _cam_left + camera_get_view_width(_cam);
-var _cam_bottom = _cam_top + camera_get_view_height(_cam);
-
-var _in_camera = (right_edge > _cam_left && left_edge < _cam_right && bottom_edge > _cam_top && top_edge < _cam_bottom );
-
-if (trigger && _in_camera)
+if (trigger)
 {
     if (gunfire_id == -1 || !audio_is_playing(gunfire_id))
     {
-        gunfire_id = audio_play_sound(snd_danger_zone_shot_fire, 80, true);
+        gunfire_id = audio_play_sound_on(emitter, snd_danger_zone_shot_fire, true, 80);
     }
 }
 else

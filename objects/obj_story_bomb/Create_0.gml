@@ -18,7 +18,7 @@ explode = function() {
     }
     state = "exploding";
     elapsed = 0;
-    audio_play_sound(snd_bomb, 70, false);
+    audio_play_sound_at(snd_bomb, x, y, 0, global.audio_falloff_ref, global.audio_falloff_max, 1, false, 70);
     sprite_index = explosion_sprite;
     image_index = 0;
     image_xscale = 0;

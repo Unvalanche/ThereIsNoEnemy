@@ -62,4 +62,55 @@ global.cfg = {
 	gunfire_zone_offset: 10,
 	gunfire_zone_cooldown : 3,
 
+	// audio: master gain, and one [sound, gain] per sound (a sound left out plays at 1)
+	audio_master: 1,
+	audio_gain: [
+		[snd_bomb, 1],
+		[snd_danger_zone_shot_fire, 1],
+		[snd_death_water, 1],
+		[snd_dialogue_tick_01, 1],
+		[snd_dialogue_tick_02, 1],
+		[snd_drag_pull_something, 1],
+		[snd_flashback_returnStreet, 1],
+		[snd_flashback_toBattlefield, 1],
+		[snd_home_bgm, 1],
+		[snd_hurt_grunt_01, 1],
+		[snd_hurt_grunt_02, 1],
+		[snd_inspect_medal_close, 1],
+		[snd_inspect_medal_open, 1],
+		[snd_inspect_paper_close, 1],
+		[snd_inspect_paper_open, 1],
+		[snd_inspect_pills_close, 1],
+		[snd_inspect_pills_open, 1],
+		[snd_land_grass, 1],
+		[snd_land_tile, 1],
+		[snd_respawn_breath, 5],
+		[snd_street_bgm, 1],
+		[snd_ui_sound, 1],
+		[snd_walk_on_grass, 5],
+		[snd_walk_on_sideway, 5],
+		[snd_warzone_bgm, 1],
+	],
+
+	// positional sounds (gunfire zone, bomb), room pixels from the player: full volume within ref, silent from max
+	audio_falloff_ref: 160,
+	audio_falloff_max: 640,
+	// how far the listener sits in front of the room: larger keeps sounds nearer the centre, smaller splits left/right more
+	audio_listener_depth: 300,
+
 };
+
+// Gains go on the sound assets, so every play picks them up (Scribble's typing ticks included).
+audio_master_gain(global.cfg.audio_master);
+for (var _i = 0; _i < array_length(global.cfg.audio_gain); _i++)
+{
+	audio_sound_gain(global.cfg.audio_gain[_i][0], global.cfg.audio_gain[_i][1], 0);
+}
+
+// Positional sounds lie on the room plane (z 0); obj_player keeps the listener audio_listener_depth in front of it,
+// so left/right follows the angle to the sound. The falloff distances are widened by that depth to stay measured along the room.
+audio_falloff_set_model(audio_falloff_linear_distance_clamped);
+// Room y points down, so the listener's up is -y (meant to put +x in the right ear; check by ear, flip the sign if swapped).
+audio_listener_orientation(0, 0, 1, 0, -1, 0);
+global.audio_falloff_ref = point_distance(0, 0, global.cfg.audio_falloff_ref, global.cfg.audio_listener_depth);
+global.audio_falloff_max = point_distance(0, 0, global.cfg.audio_falloff_max, global.cfg.audio_listener_depth);

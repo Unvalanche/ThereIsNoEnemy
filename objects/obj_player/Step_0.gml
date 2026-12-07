@@ -4,6 +4,9 @@ if (input_pressed(global.keybinds.toggle_debug_log))
 	show_debug_log(!is_debug_overlay_open());
 }
 
+// Positional sounds are heard from the player (see the audio setup in scr_config).
+audio_listener_position(x, y, -global.cfg.audio_listener_depth);
+
 // Console typing must not also move or jump the player.
 var _input_enabled = !is_keyboard_used_debug_overlay();
 
@@ -323,7 +326,7 @@ if (_target_sound!= noone)
 {
 	if (move_sound_id == -1 || !audio_is_playing(move_sound_id))
 	{
-		move_sound_id = audio_play_sound(_target_sound,80,false,5.0)
+		move_sound_id = audio_play_sound(_target_sound,80,false)
 	}
 }
 
@@ -333,16 +336,16 @@ if (!previous_grounded && grounded)
 	{
 		if(y < global.cfg.flashback_offset_y)
 		{
-			audio_play_sound(snd_land_grass, 80, false, 1.0)
+			audio_play_sound(snd_land_grass, 80, false)
 		}
 		else
 		{
-			audio_play_sound(snd_land_tile,80,false,1.0)
+			audio_play_sound(snd_land_tile,80,false)
 		}
 	}
 	else
 	{
-		audio_play_sound(snd_land_tile,80,false,1.0)
+		audio_play_sound(snd_land_tile,80,false)
 	}
 }
 previous_grounded = grounded;
