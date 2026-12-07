@@ -12,3 +12,19 @@ scribble(ChatterboxGetOption(_controller.vm, slot))
     .scale(_scale)
     .align(fa_left, fa_top).wrap(sprite_width - 2 * _padding)
     .draw(x + _padding, y + _padding);
+
+if (slot == 0 && _controller.choice_seconds_left > 0) {
+    var _seconds = _controller.choice_seconds_left;
+    var _fraction = clamp(_seconds / global.cfg.hospital_choice_seconds, 0, 1);
+    var _urgency = clamp(1 - _seconds / 5, 0, 1);
+    var _fill = merge_colour(make_colour_rgb(239, 219, 180), make_colour_rgb(235, 66, 60), _urgency);
+    var _left = x + _padding;
+    var _width = sprite_width - 2 * _padding;
+    var _top = y - 16;
+    var _bottom = y - 8;
+    var _track = make_colour_rgb(49, 43, 39);
+    draw_rectangle_colour(_left - 1, _top - 1, _left + _width + 1, _bottom + 1,
+        _track, _track, _track, _track, false);
+    draw_rectangle_colour(_left, _top, _left + _width * _fraction, _bottom,
+        _fill, _fill, _fill, _fill, false);
+}

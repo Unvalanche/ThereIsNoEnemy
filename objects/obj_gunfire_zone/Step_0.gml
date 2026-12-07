@@ -30,7 +30,7 @@ else
 	        }
 	    }
 
-	    if (_player.state != "control_locked" && damage == true)
+	    if (_player.state != "control_locked" && _player.state != "dying" && damage == true)
 	    {
 			if (!audio_is_playing(snd_respawn_breath))
 			{

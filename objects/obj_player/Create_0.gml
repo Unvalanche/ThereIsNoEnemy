@@ -81,15 +81,16 @@ checkpoint_x = x;
 checkpoint_y = y;
 // Death and the elevator share this black fade: the player keeps falling but cannot act, die,
 // take checkpoints or story triggers until the fade-in ends.
-black_fade = function(_fade_out, _black_hold, _fade_in, _on_black) {
+black_fade = function(_fade_out, _black_hold, _fade_in, _on_black, _death_report = false) {
     if (state == "dying") return;
     state = "dying";
     knockback_hori_speed = 0;
     dragging_target = noone;
     pushing_target = noone;
-    instance_create_depth(0, 0, -15000, obj_room_fade, {
+    var _fade = instance_create_depth(0, 0, -15000, obj_room_fade, {
         target_room: noone, fade_out: _fade_out, black_hold: _black_hold, fade_in: _fade_in,
         on_black: _on_black, on_done: respawn_finish });
+    _fade.show_death_report = _death_report;
 };
 // Hazards call this every frame they touch the player; only the first call of a death counts.
 death_sound_id = -1;
@@ -97,7 +98,7 @@ respawn = function(_sound = choose(snd_hurt_grunt_01, snd_hurt_grunt_02)) {
     if (state == "dying") return;
     death_sound_id = audio_play_sound(_sound, 80, false);
     black_fade(global.cfg.respawn_fade_out, global.cfg.respawn_black_hold,
-        global.cfg.respawn_fade_in, respawn_at_checkpoint);
+        global.cfg.respawn_fade_in, respawn_at_checkpoint, true);
 };
 elevator_target = noone;
 ride_elevator = function(_target) {

@@ -9,6 +9,7 @@ wait_serial = 0;
 // Options are open exactly while this layer is visible.
 options_layer = "ui_dialogue_options";
 option_highlight = 0;
+choice_seconds_left = 0;
 
 story_cancel = function() {
     // Keep the source instance reference so room teardown cannot unlock the next player.
@@ -17,6 +18,7 @@ story_cancel = function() {
     story_command_cancel_wait();
     if (!ChatterboxIsStopped(vm)) ChatterboxStop(vm);
     // UI layers outlive the room; leave no options behind.
+    choice_seconds_left = 0;
     layer_set_visible(options_layer, false);
     if (instance_exists(bubble)) {
         bubble.cancel();
@@ -35,6 +37,9 @@ show_options = function() {
         flexpanel_node_style_set_display(_panel, _i < _count ? flexpanel_display.flex : flexpanel_display.none);
     }
     option_highlight = 0;
+    if (story_file == "hospital.chatter" && ChatterboxGetCurrent(vm) == "Dialogue") {
+        choice_seconds_left = global.cfg.hospital_choice_seconds;
+    }
     layer_set_visible(options_layer, true);
 };
 
@@ -49,6 +54,7 @@ select_option = function(_index) {
     if (!layer_get_visible(options_layer) || _index >= ChatterboxGetOptionCount(vm)) return;
     audio_play_sound(snd_ui_sound, 90, false);
     layer_set_visible(options_layer, false);
+    choice_seconds_left = 0;
     instance_destroy(bubble);
     bubble = noone;
     ChatterboxSelect(vm, _index);
