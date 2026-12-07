@@ -1,20 +1,38 @@
 title: Dialogue
 ---
 <<player_setcontrol(false)>>
-Doctor: Headaches, no sleep, sudden sweats... but I see no clear physical illness.
+Doctor: You're the last patient today.
+Doctor: You're here. You're... ***, right?
+Doctor: So... you said you're having trouble sleeping, you often get headaches, and sometimes you break out in a sudden sweat and your heart races.
+It's not just that.
+Doctor: What else?
+Doctor: I don't see any clear physical illness right now.
 -> I just want to know what this condition actually is.
     Doctor: I understand you want an answer.
-    Doctor: Some people who've been in combat take longer to readjust.
--> I've been back for two years! How much longer?
+    I've been like this for a long time.
+    Doctor: Some people who've been in combat do take longer to readjust after returning.
+    So you don't know either?
+    Doctor: I can't give you a precise diagnosis.
+-> It's always the same. Rest, take medicine, wait a while. But nothing has changed.
     Doctor: I know you're frustrated, but you need to calm down a bit.
+    I've been back for two years! How much longer do you want me to wait?
+    Doctor: I didn't say your problem doesn't exist.
+    Then tell me what it is.
     Doctor: I don't know. Only you know.
 -> So I'm not sick.
     Doctor: I didn't say that.
-    Doctor: I can only treat the symptoms I can confirm.
-Doctor: Anyway, painkillers help your headache a little, right?
+    Not sick, but I can't sleep. Not sick, but I crouch down every time I hear a car.
+    You have no idea what that feels like. Right?
+    A part of your soul stayed there and can never come back.
+    Doctor: I understand what you mean.
+    That's good. At least one of us understands.
+    Doctor: I can only treat you based on the symptoms I can confirm right now.
+Doctor: Anyway, you said earlier that painkillers help your headache a little, right?
 A little.
-Doctor: I'll prescribe some more. Get some rest, and cut back on drinking.
+Doctor: I'll prescribe some more for you. Try to get plenty of rest, and cut back on drinking. If things don't improve, come back.
+...Is that it?
 Doctor: That's all I can do for now.
+Okay.
 <<player_setcontrol(true)>>
 <<stop>>
 ===

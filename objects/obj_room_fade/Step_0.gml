@@ -4,10 +4,23 @@ switch (phase) {
         opacity = fade_out <= 0 ? 1 : min(1, elapsed / fade_out);
         if (opacity >= 1) { phase = "hold"; elapsed = 0; }
         break;
+    case "report":
+        if (!is_keyboard_used_debug_overlay() && input_pressed(global.keybinds.restart)) {
+            on_black();
+            phase = "in";
+            elapsed = 0;
+        } else if (elapsed >= 0.15) {
+            refresh_report();
+            elapsed = 0;
+        }
+        break;
     case "hold":
         if (elapsed < black_hold) break;
-        // A death fade (no target Room) resets the player in place instead of switching Room.
-        if (target_room == noone) {
+        if (show_death_report) {
+            begin_report();
+            phase = "report";
+            elapsed = 0;
+        } else if (target_room == noone) {
             on_black();
             phase = "in";
             elapsed = 0;
