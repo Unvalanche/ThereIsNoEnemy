@@ -42,10 +42,11 @@ global.cfg = {
 	inspect_text_width: 0.85,
 	inspect_text_scale: 2,
 
-	// ending after the mirror, in seconds: fade to black, black hold, text fade-in (the text then stays)
+	// ending after the mirror, in seconds: fade to black, black hold, text fade-in (the text then stays), then wait before J can exit
 	ending_fade_out: 1,
 	ending_black_hold: 1,
 	ending_text_fade_in: 2,
+	ending_exit_delay: 3,
 	ending_text_scale: 2,
 
 	// outline on the object J would act on right now; width in room pixels

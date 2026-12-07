@@ -8,6 +8,7 @@ global.keybinds = {
     jump:       { keys: [vk_space, ord("W"), vk_up] },
     grab:       { keys: [ord("J")] },                                   // [hint] push_pull, inspect
     close_inspect: { keys: [ord("J"), vk_enter], mouse: [mb_left] },    // [hint] close_inspect
+    exit_game:     { keys: [ord("J")] },                                // [hint] exit_game; only on the ending screen
 
     advance:         { keys: [vk_enter] },             // [hint] skip; skips typing and moves to the next line
     confirm_option:  { keys: [vk_enter] },                               // [hint] confirm

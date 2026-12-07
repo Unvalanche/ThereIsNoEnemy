@@ -7,6 +7,7 @@ enum KeyHint {
     push_pull,
     inspect,
     close_inspect,
+    exit_game,
     count
 }
 
@@ -18,6 +19,7 @@ global.key_hint_text = [
     "Hold J: Push/Pull",
     "J: Inspect",
     "J/Enter/Click: Close",
+    "J: Exit game",
 ];
 if (array_length(global.key_hint_text) != KeyHint.count) show_error("scr_key_hint: KeyHint and key_hint_text differ in length", true);
 
