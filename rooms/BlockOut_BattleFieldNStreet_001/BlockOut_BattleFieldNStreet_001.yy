@@ -132,6 +132,7 @@
     {"name":"inst_664497D7","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_610DD044","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
     {"name":"inst_2A1BBB64","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
+    {"name":"inst_36987177","path":"rooms/BlockOut_BattleFieldNStreet_001/BlockOut_BattleFieldNStreet_001.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -341,6 +342,7 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_story_trigger","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"propertyId":{"name":"node","path":"objects/obj_story_trigger/obj_story_trigger.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Man_03",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":16.75,"x":1009.218,"y":2577.25,},
         {"$GMRInstance":"v4","%Name":"inst_2A1BBB64","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2A1BBB64","objectId":{"name":"obj_flashback_point","path":"objects/obj_flashback_point/obj_flashback_point.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":3.84375,"x":664.0,"y":667.25,},
+        {"$GMRInstance":"v4","%Name":"inst_36987177","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_36987177","objectId":{"name":"obj_audio_controller","path":"objects/obj_audio_controller/obj_audio_controller.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":768.0,"y":144.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Battlefield_Objects_Interactable","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Battlefield_Objects_Interactable","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":207,"SerialiseWidth":207,"TileCompressedData":[
           -94,0,-113,-2147483648,-94,0,-113,-2147483648,-94,0,-113,-2147483648,-94,0,-113,-2147483648,-94,0,-113,

@@ -39,12 +39,15 @@ show_options = function() {
 };
 
 highlight_option = function(_index) {
-    if (layer_get_visible(options_layer)) option_highlight = _index;
+    if (!layer_get_visible(options_layer) || _index == option_highlight) return;
+    option_highlight = _index;
+    audio_play_sound(snd_ui_sound, 90, false);
 };
 
 // Keys, number keys and clicks all answer through here.
 select_option = function(_index) {
     if (!layer_get_visible(options_layer) || _index >= ChatterboxGetOptionCount(vm)) return;
+    audio_play_sound(snd_ui_sound, 90, false);
     layer_set_visible(options_layer, false);
     instance_destroy(bubble);
     bubble = noone;

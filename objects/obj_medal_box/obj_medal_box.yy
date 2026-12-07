@@ -5,6 +5,8 @@
   "managed":true,
   "name":"obj_medal_box",
   "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},"propertyId":{"name":"inspect_open_sound","path":"objects/obj_inspectable/obj_inspectable.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"snd_inspect_medal_open",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},"propertyId":{"name":"inspect_close_sound","path":"objects/obj_inspectable/obj_inspectable.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"snd_inspect_medal_close",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},"propertyId":{"name":"inspect_text","path":"objects/obj_inspectable/obj_inspectable.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"This is a example text",},
   ],
   "parent":{

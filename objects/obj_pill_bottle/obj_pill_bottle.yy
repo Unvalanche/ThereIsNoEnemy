@@ -4,7 +4,10 @@
   "eventList":[],
   "managed":true,
   "name":"obj_pill_bottle",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},"propertyId":{"name":"inspect_open_sound","path":"objects/obj_inspectable/obj_inspectable.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"snd_inspect_pills_open",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_inspectable","path":"objects/obj_inspectable/obj_inspectable.yy",},"propertyId":{"name":"inspect_close_sound","path":"objects/obj_inspectable/obj_inspectable.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"snd_inspect_pills_close",},
+  ],
   "parent":{
     "name":"Inspectable",
     "path":"folders/Objects/Inspectable.yy",
