@@ -10,6 +10,9 @@ audio_listener_position(x, y, -global.cfg.audio_listener_depth);
 // Console typing must not also move or jump the player.
 var _input_enabled = !is_keyboard_used_debug_overlay();
 
+// The report can stay open indefinitely, including after a fall into water.
+if (state == "dying" && instance_exists(obj_room_fade) && obj_room_fade.phase == "report") exit;
+
 vert_speed += 0.3;
 hori_speed = 0;
 
