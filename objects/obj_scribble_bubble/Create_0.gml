@@ -28,6 +28,7 @@ if (!scribble_font_exists(_font)) {
 
 body = scribble(speech_text, id).starting_format(_font, c_white)
     .align(fa_left, fa_top).wrap(260);
-typist = scribble_typist().in(30 / 60, 0);
+typist = scribble_typist().in(30 / 60, 0)
+    .sound_per_char([snd_dialogue_tick_01, snd_dialogue_tick_02], 0.95, 1.05, " ");
 box_width = max(32, body.get_width() + 2 * padding);
 box_height = max(32, body.get_height() + 2 * padding);

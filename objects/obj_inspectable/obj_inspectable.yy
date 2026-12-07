@@ -30,6 +30,8 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"inspect_scale","filters":[],"listItems":[],"multiselect":false,"name":"inspect_scale","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"4","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"inspect_text","filters":[],"listItems":[],"multiselect":false,"name":"inspect_text","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"inspect_open_sound","filters":[],"listItems":[],"multiselect":false,"name":"inspect_open_sound","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"snd_inspect_paper_open","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"inspect_close_sound","filters":[],"listItems":[],"multiselect":false,"name":"inspect_close_sound","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"snd_inspect_paper_close","varType":4,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

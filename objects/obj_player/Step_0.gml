@@ -97,6 +97,7 @@ switch (state)
 			{
 				state = "inspecting";
 				inspecting_target = _prop;
+				audio_play_sound(_prop.inspect_open_sound, 80, false);
 			}
 			else if (_corpse != noone)
 			{
@@ -184,6 +185,7 @@ switch (state)
 		// The opening J press was last frame, so it cannot close the view straight away.
 		if (!instance_exists(inspecting_target) || (_input_enabled && input_pressed(global.keybinds.close_inspect)))
 		{
+			if (instance_exists(inspecting_target)) audio_play_sound(inspecting_target.inspect_close_sound, 80, false);
 			state = "idle";
 			inspecting_target = noone;
 			break;
@@ -424,4 +426,8 @@ if (_checkpoint != noone && !_checkpoint.activated) {
 }
 
 // Control lock makes the player immune; touching a hazard after unlock still kills.
-if (state != "control_locked" && (place_meeting(x, y, obj_spike) || place_meeting(x, y, obj_water))) respawn();
+if (state != "control_locked")
+{
+	if (place_meeting(x, y, obj_water)) respawn(snd_death_water);
+	else if (place_meeting(x, y, obj_spike)) respawn();
+}
