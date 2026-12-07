@@ -59,7 +59,6 @@ global.cfg = {
 	bomb_explosion_grow_seconds: 0.1,
 	
 	// gunfire_zone
-	gunfire_zone_offset: 10,
 	gunfire_zone_cooldown : 3,
 
 	// audio: master gain, and one [sound, gain] per sound (a sound left out plays at 1)

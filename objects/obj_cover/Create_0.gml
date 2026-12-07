@@ -1,1 +1,1 @@
-vert_speed = 0;
+depth -= 1; // drawn over the player so it hides them
