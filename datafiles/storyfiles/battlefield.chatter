@@ -74,6 +74,64 @@ title: Ending
 <<chapter_set(2)>>
 ===
 
+title: Street_Beginning
+---
+[shake]I can't get my head straight...[shake]
+[shake]What did I do...?[shake]
+Let's go home and take the painkillers for now.
+<<stop>>
+===
+
+title: Businessman
+---
+Businessman: I'm in front of the hospital right now, boss.
+<<stop>>
+===
+
+title: Student_01
+---
+Student_01: My assignment is piled up like a mountain...
+<<stop>>
+===
+
+title: Wokers_01
+---
+Wokers_01: Where'd the cone go?
+Wokers_02: I saw a guy struggling with that a little while ago.
+<<stop>>
+===
+
+title: Man_01
+---
+Man_01: Hey, man, how've you been?
+Man_02: I've been doing great! You look great, too!
+<<stop>>
+===
+
+title: Man_02
+---
+Man_03: Huh... Why is all this trash scattered around?
+<<stop>>
+===
+
+title: Businesswoman_01
+---
+Businesswoman_01: [shake]What is this sickening smell!?[shake]
+<<stop>>
+===
+
+title: Businesswoman_02
+---
+Businesswoman_02: Wh...Why is there a bench here?
+<<stop>>
+===
+
+title: Man_03
+---
+Man_04: [shake]Nooo! Where is my package!![shake]
+<<stop>>
+===
+
 title: Home
 ---
 <<player_setcontrol(false)>>
