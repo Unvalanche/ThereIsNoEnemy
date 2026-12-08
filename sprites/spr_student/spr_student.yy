@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":7,
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"NPCs",
+    "path":"folders/Sprites/NPCs.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

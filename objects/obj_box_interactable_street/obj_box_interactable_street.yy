@@ -6,8 +6,8 @@
   "name":"obj_box_interactable_street",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Pushables",
+    "path":"folders/Objects/Pushables.yy",
   },
   "parentObjectId":{
     "name":"obj_box_interactable",

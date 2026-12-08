@@ -6,8 +6,8 @@
   "name":"obj_collision",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Level",
+    "path":"folders/Objects/Level.yy",
   },
   "parentObjectId":{
     "name":"obj_solid",

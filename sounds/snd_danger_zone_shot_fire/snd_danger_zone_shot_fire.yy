@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_danger_zone_shot_fire",
   "parent":{
-    "name":"Sounds",
-    "path":"folders/Sounds.yy",
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

@@ -10,8 +10,8 @@
   "name":"obj_audio_controller",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":true,

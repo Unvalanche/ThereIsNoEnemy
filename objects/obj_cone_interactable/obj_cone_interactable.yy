@@ -6,8 +6,8 @@
   "name":"obj_cone_interactable",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Pushables",
+    "path":"folders/Objects/Pushables.yy",
   },
   "parentObjectId":{
     "name":"obj_deadman_interactable",

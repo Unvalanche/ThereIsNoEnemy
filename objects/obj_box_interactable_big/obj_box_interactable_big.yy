@@ -6,8 +6,8 @@
   "name":"obj_box_interactable_big",
   "overriddenProperties":[],
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Pushables",
+    "path":"folders/Objects/Pushables.yy",
   },
   "parentObjectId":{
     "name":"obj_box_interactable",

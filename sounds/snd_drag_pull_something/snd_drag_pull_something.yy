@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_drag_pull_something",
   "parent":{
-    "name":"Sounds",
-    "path":"folders/Sounds.yy",
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

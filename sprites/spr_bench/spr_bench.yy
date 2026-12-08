@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Pushables",
+    "path":"folders/Sprites/Pushables.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

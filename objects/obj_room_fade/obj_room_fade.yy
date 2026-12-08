@@ -11,8 +11,8 @@
   "name":"obj_room_fade",
   "overriddenProperties":[],
   "parent":{
-    "name":"Story",
-    "path":"folders/Objects/Story.yy",
+    "name":"UI",
+    "path":"folders/Objects/UI.yy",
   },
   "parentObjectId":null,
   "persistent":true,

@@ -125,8 +125,8 @@
   "maintainGms1Font":false,
   "name":"fnt_speech_default",
   "parent":{
-    "name":"ThereIsNoEnemy",
-    "path":"ThereIsNoEnemy.yyp",
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
   },
   "pointRounding":0,
   "ranges":[

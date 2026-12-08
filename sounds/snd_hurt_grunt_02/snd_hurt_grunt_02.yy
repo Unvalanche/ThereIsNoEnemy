@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_hurt_grunt_02",
   "parent":{
-    "name":"Sounds",
-    "path":"folders/Sounds.yy",
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

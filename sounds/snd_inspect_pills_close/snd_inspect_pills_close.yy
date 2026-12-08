@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_inspect_pills_close",
   "parent":{
-    "name":"Sounds",
-    "path":"folders/Sounds.yy",
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
