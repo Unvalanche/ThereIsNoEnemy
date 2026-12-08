@@ -408,11 +408,6 @@ if (_flashback_point != noone && _flashback_point != flashback_point_inside
 }
 flashback_point_inside = _flashback_point;
 
-if (place_meeting(x, y, obj_flag))
-{
-	room_goto_next();
-}
-
 var _checkpoint = instance_place(x, y, obj_checkpoint);
 if (_checkpoint != noone && !_checkpoint.activated) {
     _checkpoint.activated = true;
@@ -435,5 +430,4 @@ if (_checkpoint != noone && !_checkpoint.activated) {
 if (state != "control_locked")
 {
 	if (place_meeting(x, y, obj_water)) respawn(snd_death_water);
-	else if (place_meeting(x, y, obj_spike)) respawn();
 }

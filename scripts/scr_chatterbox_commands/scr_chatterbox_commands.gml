@@ -128,7 +128,7 @@ function player_knockback(_horizontal_speed, _vertical_speed) {
 }
 
 /// @description Use as the source node's final command to fade out, hold black, switch Room, and fade in.
-/// Usage: <<room_transition_fade("rm_hospital_demo", 0.8, 0.8, 1.0)>> or <<room_transition_fade("BlockOut_Battlefield_Street", 0.8, 0.8, 1.0, 512, 2600)>>.
+/// Usage: <<room_transition_fade("rm_hospital_demo", 0.8, 0.8, 1.0)>> or <<room_transition_fade("BlockOut_BattleFieldNStreet_001", 0.8, 0.8, 1.0, 3253, 2925)>>.
 /// Arguments: target Room name, fade-out seconds, black-hold seconds, fade-in seconds. All durations must be >= 0; 0 is valid.
 /// Optional x, y (Room coordinates, the player's feet): the player arrives there instead of its Room start, and it becomes the current checkpoint.
 /// Stops the source VM without executing subsequent node content; preserves the current player input lock.
